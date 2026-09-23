@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jake Tempesta | Colorful Web Space</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background glow blobs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">
+        <span>✨</span> Jake Tempesta
+      </a>
+
+      <!-- Color Theme Switcher -->
+      <div class="theme-controls">
+        <span class="theme-label">Color Themes:</span>
+        <button class="theme-btn theme-btn-violet active" title="Sunset Violet Theme" data-set-theme="default"></button>
+        <button class="theme-btn theme-btn-ocean" title="Ocean Breeze Theme" data-set-theme="ocean"></button>
+        <button class="theme-btn theme-btn-neon" title="Electric Neon Theme" data-set-theme="neon"></button>
+        <button class="theme-btn theme-btn-forest" title="Emerald Forest Theme" data-set-theme="forest"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="badge">
+        <span class="badge-dot"></span> Live &amp; Colorful
+      </div>
+      <h1>
+        Welcome to My <span class="gradient-text">Vibrant Website</span>
+      </h1>
+      <p class="hero-subtitle">
+        Exploring code, building awesome projects, and bringing ideas to life with bold colors, sleek typography, and interactive design.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" id="surpriseColorBtn">
+          🎨 Surprise Color Glow!
+        </button>
+        <a href="#project-index" class="btn btn-secondary">
+          Browse Projects ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- Interactive Showcase Box -->
+    <section class="showcase-box">
+      <h3>The Power of Color</h3>
+      <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+        Colors breathe energy, emotion, and clarity into modern websites. Click the theme circles in the navbar above to switch palettes!
+      </p>
+
+      <div class="color-pills">
+        <span class="pill pill-1">Sunset Rose</span>
+        <span class="pill pill-2">Ultra Violet</span>
+        <span class="pill pill-3">Neon Cyan</span>
+        <span class="pill pill-4">Mint Emerald</span>
+        <span class="pill pill-5">Warm Amber</span>
+      </div>
+
+      <p id="colorCounterText" style="font-size: 0.95rem; color: var(--text-accent); font-weight: 600;">
+        Currently enjoying the Sunset Violet color scheme.
+      </p>
+    </section>
+
+    <!-- Project Index -->
+    <section class="project-index" id="project-index">
+      <div class="section-header">
+        <h2>Project Index</h2>
+        <p>One place to find everything I make this semester.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-entry">
+          <div class="project-number">01</div>
+          <div class="project-entry-content">
+            <span class="card-tag tag-cyan">First Project</span>
+            <h3>Selfie</h3>
+            <p>A semester project documented in the makes folder.</p>
+          </div>
+          <a class="project-link" href="makes/selfie.md" aria-label="Open the Selfie project">Open project <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <a class="index-link" href="makes/">Open the full project index <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Feature Cards Grid -->
+    <section class="features-section" id="projects">
+      <div class="section-header">
+        <h2>What's Happening Here</h2>
+        <p>A few highlights from my tech and development journey</p>
+      </div>
+
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-top-stripe stripe-purple"></div>
+          <div class="card-icon icon-purple">🚀</div>
+          <span class="card-tag tag-purple">Getting Started</span>
+          <h3 style="margin-top: 14px;">GitHub Desktop &amp; Git</h3>
+          <p>
+            Mastered version control basics: creating branches, writing meaningful commits, and syncing code to GitHub.
+          </p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-top-stripe stripe-cyan"></div>
+          <div class="card-icon icon-cyan">🎨</div>
+          <span class="card-tag tag-cyan">Visual Design</span>
+          <h3 style="margin-top: 14px;">Modern CSS &amp; Gradients</h3>
+          <p>
+            Vibrant multi-stop gradients, glassmorphic card effects, dynamic themes, and responsive design for every device.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-top-stripe stripe-amber"></div>
+          <div class="card-icon icon-amber">⚡</div>
+          <span class="card-tag tag-amber">Interactivity</span>
+          <h3 style="margin-top: 14px;">Instant Dynamic Feedback</h3>
+          <p>
+            Interactive theme toggling and real-time color shifting powered by vanilla JavaScript with zero dependencies.
+          </p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="card-top-stripe stripe-green"></div>
+          <div class="card-icon icon-green">🌱</div>
+          <span class="card-tag tag-green">Looking Ahead</span>
+          <h3 style="margin-top: 14px;">Future Creations</h3>
+          <p>
+            More web apps, coding experiments, portfolio projects, and creative ideas ready to be built and shared.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>Built with ❤️ and vibrant colors by <strong>Jake Tempesta</strong>.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Theme switching logic
+    const themeButtons = document.querySelectorAll('.theme-btn');
+    const statusText = document.getElementById('colorCounterText');
+    const themeNames = {
+      'default': 'Sunset Violet',
+      'ocean': 'Ocean Breeze',
+      'neon': 'Electric Neon',
+      'forest': 'Emerald Forest'
+    };
+
+    themeButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const theme = button.getAttribute('data-set-theme');
+        
+        // Update active class on buttons
+        themeButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        // Apply theme to root
+        if (theme === 'default') {
+          document.documentElement.removeAttribute('data-theme');
+        } else {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+
+        if (statusText) {
+          statusText.textContent = `Currently enjoying the ${themeNames[theme] || 'Custom'} color scheme.`;
+        }
+      });
+    });
+
+    // Surprise Color Glow button
+    const surpriseBtn = document.getElementById('surpriseColorBtn');
+    const glow1 = document.querySelector('.glow-1');
+    const glow2 = document.querySelector('.glow-2');
+    const glow3 = document.querySelector('.glow-3');
+
+    const randomHues = [
+      ['#f43f5e', '#8b5cf6', '#06b6d4'],
+      ['#f59e0b', '#ec4899', '#3b82f6'],
+      ['#10b981', '#06b6d4', '#a855f7'],
+      ['#fb7185', '#38bdf8', '#fbbf24'],
+      ['#ec4899', '#f43f5e', '#84cc16']
+    ];
+    let hueIndex = 0;
+
+    surpriseBtn.addEventListener('click', () => {
+      hueIndex = (hueIndex + 1) % randomHues.length;
+      const [c1, c2, c3] = randomHues[hueIndex];
+      glow1.style.background = c1;
+      glow2.style.background = c2;
+      glow3.style.background = c3;
+      
+      surpriseBtn.style.transform = 'scale(1.08)';
+      setTimeout(() => {
+        surpriseBtn.style.transform = 'scale(1)';
+      }, 200);
+    });
+  </script>
+</body>
+</html>
+
