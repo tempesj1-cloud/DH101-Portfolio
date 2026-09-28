@@ -3,23 +3,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project Index | Jake Tempesta</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; }
-    body { margin: 0; padding: 48px 24px; }
-    main { max-width: 760px; margin: 0 auto; }
-    a { color: #67e8f9; }
-    li { margin: 16px 0; }
-  </style>
+  <title>Makes Directory — Jake Tempesta | DH101</title>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <main>
-    <p><a href="../index.html">← Back to homepage</a></p>
-    <h1>Project Index</h1>
-    <p>Projects created during the semester.</p>
-    <ol>
-      <li><a href="selfie.md">Selfie</a></li>
-    </ol>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="../index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 48px 0 64px;">
+    <a href="../index.html" class="back-link">
+      <span>←</span> Back to Homepage
+    </a>
+
+    <section class="page-hero" style="padding-top: 12px;">
+      <h1>Makes Directory</h1>
+      <p class="hero-lead">
+        Chronological index of all 13 semester makes. You can also view the full timeline on the <a href="../projects.html" style="color: var(--accent); font-weight: 600;">Projects</a> page.
+      </p>
+    </section>
+
+    <div class="project-cards" style="margin-top: 24px;">
+      <!-- Make 1 -->
+      <article class="project-card">
+        <div class="project-card-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(16, 185, 129, 0.15)); font-size: 3rem;">
+          💻
+        </div>
+        <div class="project-card-body">
+          <div class="badge-row">
+            <span class="badge">Week 01</span>
+            <span class="badge">Make 1</span>
+            <span class="badge badge-success">✓ Completed</span>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>Semantic HTML5 and CSS design system with GitHub Desktop workflows.</p>
+          <a href="../index.html" class="project-card-footer">
+            <span>View homepage</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Make 2 -->
+      <article class="project-card">
+        <div class="project-card-dual-media">
+          <img src="images/make2-photo1.jpg" alt="Jake hiking on mountain trail" loading="lazy">
+          <img src="images/make2-photo2.jpg" alt="Jake portrait in pine forest" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="badge-row">
+            <span class="badge">Week 03</span>
+            <span class="badge">Make 2</span>
+            <span class="badge badge-success">✓ Completed</span>
+          </div>
+          <h3>Selfie &amp; Digital Identity</h3>
+          <p>Two outdoor compositions exploring landscape depth and personal voice on mountain trails.</p>
+          <a href="selfie.html" class="project-card-footer">
+            <span>View photo gallery</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Make 3 -->
+      <article class="project-card">
+        <div class="project-card-media">
+          <img src="images/make3-comic.png" alt="AI Day in DH comic preview" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="badge-row">
+            <span class="badge">Week 04</span>
+            <span class="badge">Make 3</span>
+            <span class="badge badge-success">✓ Completed</span>
+          </div>
+          <h3>AI Day in DH!</h3>
+          <p>A 6-panel digital comic exploring human-AI collaboration and why authorship belongs to humans.</p>
+          <a href="make3.html" class="project-card-footer">
+            <span>Read comic</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top: 48px; text-align: center;">
+      <a href="../projects.html" class="btn btn-primary">View Full 13 Makes Timeline →</a>
+    </div>
   </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+  </script>
 </body>
 </html>

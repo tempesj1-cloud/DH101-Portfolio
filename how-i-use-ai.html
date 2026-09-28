@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI &amp; Ethics — Jake Tempesta | DH101 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html" class="active">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>How I Use AI &amp; Digital Ethics</h1>
+        <p class="hero-lead">
+          Principles, boundaries, and critical frameworks for working with artificial intelligence in the humanities.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 800px;">
+        <h2>The Core Framework: Tool vs. Author</h2>
+        <p style="font-size: 1.1rem; line-height: 1.7; color: var(--muted); margin: 16px 0 24px;">
+          As explored in my <strong><a href="makes/make3.html" style="color: var(--accent); font-weight: 600;">Make 3 Comic ("AI Day in DH!")</a></strong>, AI systems excel at pattern detection and automated generation, but they lack lived experience, genuine personal intent, and moral responsibility.
+        </p>
+
+        <div style="background: var(--surface); border-left: 4px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 20px 24px; margin-bottom: 32px; box-shadow: var(--shadow);">
+          <p style="font-size: 1.15rem; font-weight: 600; color: var(--ink); margin-bottom: 6px;">
+            "AI finds patterns. YOU decide what matters!"
+          </p>
+          <p style="color: var(--muted); font-size: 0.95rem; margin: 0;">
+            Key takeaway from Fran during AI Day in DH class.
+          </p>
+        </div>
+
+        <h3 style="margin-top: 32px; margin-bottom: 12px;">1. Prompt Smart, Edit Boldly</h3>
+        <p style="color: var(--muted); line-height: 1.7;">
+          Broad, generic prompts lead to generic, flattened output. In this portfolio, I use AI to brainstorm structures, debug code, and explore ideas, but every finished piece must reflect my own personal voice, authentic context, and editorial judgment.
+        </p>
+
+        <h3 style="margin-top: 28px; margin-bottom: 12px;">2. Transparency &amp; Attribution</h3>
+        <p style="color: var(--muted); line-height: 1.7;">
+          Whenever AI tools are utilized in the preparation or assistance of a make, that role is made explicit. Digital humanities is built on the scholarly ethic of citing sources and understanding how materials were created.
+        </p>
+
+        <h3 style="margin-top: 28px; margin-bottom: 12px;">3. Privacy and Data Awareness</h3>
+        <p style="color: var(--muted); line-height: 1.7;">
+          Generative models are trained on massive cultural data. Working with them requires constant awareness of whose voices were scraped, whose labor trained them, and how bias can be quietly reproduced.
+        </p>
+
+        <div style="margin-top: 40px; padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+          <div>
+            <h4 style="font-size: 1.1rem; margin-bottom: 4px;">Explore Make 3: AI Day in DH!</h4>
+            <p style="color: var(--muted); font-size: 0.9rem; margin: 0;">See these ethical ideas illustrated in the 6-panel comic strip.</p>
+          </div>
+          <a href="makes/make3.html" class="btn btn-primary">Read Make 3 Comic →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

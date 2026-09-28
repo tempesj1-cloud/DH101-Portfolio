@@ -3,220 +3,283 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jake Tempesta | Colorful Web Space</title>
+  <title>Jake Tempesta — DH101 Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Ambient background glow blobs -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
-  <div class="ambient-glow glow-3"></div>
-
-  <!-- Header & Navigation -->
-  <header>
-    <div class="container nav-wrapper">
-      <a href="#" class="logo">
-        <span>✨</span> Jake Tempesta
-      </a>
-
-      <!-- Color Theme Switcher -->
-      <div class="theme-controls">
-        <span class="theme-label">Color Themes:</span>
-        <button class="theme-btn theme-btn-violet active" title="Sunset Violet Theme" data-set-theme="default"></button>
-        <button class="theme-btn theme-btn-ocean" title="Ocean Breeze Theme" data-set-theme="ocean"></button>
-        <button class="theme-btn theme-btn-neon" title="Electric Neon Theme" data-set-theme="neon"></button>
-        <button class="theme-btn theme-btn-forest" title="Emerald Forest Theme" data-set-theme="forest"></button>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
       </div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <!-- Hero Section -->
     <section class="hero">
-      <div class="badge">
-        <span class="badge-dot"></span> Live &amp; Colorful
-      </div>
-      <h1>
-        Welcome to My <span class="gradient-text">Vibrant Website</span>
-      </h1>
-      <p class="hero-subtitle">
-        Exploring code, building awesome projects, and bringing ideas to life with bold colors, sleek typography, and interactive design.
-      </p>
-      <div class="hero-cta">
-        <button class="btn btn-primary" id="surpriseColorBtn">
-          🎨 Surprise Color Glow!
-        </button>
-        <a href="#project-index" class="btn btn-secondary">
-          Browse Projects ↓
-        </a>
+      <div class="container">
+        <h1>Thinking with code, making with intent</h1>
+        <p class="hero-lead">
+          My name is Jake Tempesta, and this portfolio tracks how I explore digital humanities, web design, and human creativity through projects, visual experiments, and reflective makes. The work is about choices — what to include, what to question, and how to keep human meaning at the center of technology.
+        </p>
+        <ul class="bio-bullets">
+          <li>Student at Denison University · Digital Humanities 101</li>
+          <li>Interested in creative computing, web architecture, and digital identity</li>
+          <li>Building 13 semester makes exploring identity, AI collaboration, and digital tools</li>
+        </ul>
+        <div class="hero-cta-row">
+          <a href="#featured-projects" class="btn btn-primary">View my work ↓</a>
+          <a href="projects.html" class="btn btn-secondary">All 13 Makes →</a>
+        </div>
       </div>
     </section>
 
-    <!-- Interactive Showcase Box -->
-    <section class="showcase-box">
-      <h3>The Power of Color</h3>
-      <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
-        Colors breathe energy, emotion, and clarity into modern websites. Click the theme circles in the navbar above to switch palettes!
-      </p>
-
-      <div class="color-pills">
-        <span class="pill pill-1">Sunset Rose</span>
-        <span class="pill pill-2">Ultra Violet</span>
-        <span class="pill pill-3">Neon Cyan</span>
-        <span class="pill pill-4">Mint Emerald</span>
-        <span class="pill pill-5">Warm Amber</span>
+    <!-- About This Portfolio Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About this portfolio</h2>
+          <p>
+            This is my personal portfolio space for Digital Humanities 101 — a curated look at projects, reflections, and experiments that show how I think, make, and learn. For more context, visit the <a href="about.html" style="color: var(--accent); font-weight: 600;">About</a> page or explore my approach to creative tools on the <a href="how-i-use-ai.html" style="color: var(--accent); font-weight: 600;">AI &amp; Ethics</a> page.
+          </p>
+        </div>
       </div>
-
-      <p id="colorCounterText" style="font-size: 0.95rem; color: var(--text-accent); font-weight: 600;">
-        Currently enjoying the Sunset Violet color scheme.
-      </p>
     </section>
 
-    <!-- Project Index -->
-    <section class="project-index" id="project-index">
-      <div class="section-header">
-        <h2>Project Index</h2>
-        <p>One place to find everything I make this semester.</p>
-      </div>
+    <!-- Featured Projects Section -->
+    <section class="section" id="featured-projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <p>Highlights from my coursework with direct links to full write-ups and galleries.</p>
+        </div>
 
-      <div class="project-list">
-        <article class="project-entry">
-          <div class="project-number">01</div>
-          <div class="project-entry-content">
-            <span class="card-tag tag-cyan">First Project</span>
-            <h3>Selfie</h3>
-            <p>A semester project documented in the makes folder.</p>
+        <div class="project-cards">
+          <!-- Make 1 -->
+          <article class="project-card">
+            <div class="project-card-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(16, 185, 129, 0.15)); font-size: 3rem;">
+              💻
+            </div>
+            <div class="project-card-body">
+              <div class="badge-row">
+                <span class="badge">Week 01</span>
+                <span class="badge">Make 1</span>
+                <span class="badge badge-success">✓ Completed</span>
+              </div>
+              <h3>Portfolio Website</h3>
+              <p>
+                Established the portfolio web space using modern semantic HTML5, CSS design systems, Git version control, and GitHub Desktop workflows.
+              </p>
+              <a href="projects.html#make-01" class="project-card-footer">
+                <span>View project write-up</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Make 2: Selfie -->
+          <article class="project-card">
+            <div class="project-card-dual-media">
+              <img src="images/make2-photo1.jpg" alt="Jake on mountain hiking trail" loading="lazy">
+              <img src="images/make2-photo2.jpg" alt="Jake portrait in pine forest" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="badge-row">
+                <span class="badge">Week 03</span>
+                <span class="badge">Make 2</span>
+                <span class="badge badge-success">✓ Completed</span>
+              </div>
+              <h3>Selfie &amp; Digital Identity</h3>
+              <p>
+                Dual self-portrait project exploring natural lighting, personal perspective, and environmental framing against alpine mountain trails.
+              </p>
+              <a href="makes/selfie.html" class="project-card-footer">
+                <span>View photo gallery</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Make 3: AI Day in DH! -->
+          <article class="project-card">
+            <div class="project-card-media">
+              <img src="images/make3-comic.png" alt="AI Day in DH comic preview" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="badge-row">
+                <span class="badge">Week 04</span>
+                <span class="badge">Make 3</span>
+                <span class="badge badge-success">✓ Completed</span>
+              </div>
+              <h3>AI Day in DH!</h3>
+              <p>
+                A 6-panel comic starring Jake, Fran, and Botty the AI reflecting on human-AI collaboration and why authentic authorship belongs to humans.
+              </p>
+              <a href="makes/make3.html" class="project-card-footer">
+                <span>Read the comic</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Snapshot Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Personal Snapshot</h2>
+          <p>A few quick details to make this space feel more like me.</p>
+        </div>
+
+        <div class="card-grid-3">
+          <div class="info-card">
+            <h3>Focus areas</h3>
+            <ul>
+              <li>Digital humanities &amp; ethics</li>
+              <li>Web architecture &amp; interface design</li>
+              <li>Visual storytelling &amp; composition</li>
+            </ul>
           </div>
-          <a class="project-link" href="makes/selfie.md" aria-label="Open the Selfie project">Open project <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
 
-      <a class="index-link" href="makes/">Open the full project index <span aria-hidden="true">→</span></a>
+          <div class="info-card">
+            <h3>Favorite tools</h3>
+            <ul>
+              <li>Git &amp; GitHub Desktop</li>
+              <li>VS Code &amp; Modern CSS</li>
+              <li>Digital comic &amp; photography tools</li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3>Quick intro</h3>
+            <p>
+              Undergraduate student at Denison University taking DH101. Exploring how digital technologies transform the way we learn, express identity, and solve problems.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Feature Cards Grid -->
-    <section class="features-section" id="projects">
-      <div class="section-header">
-        <h2>What's Happening Here</h2>
-        <p>A few highlights from my tech and development journey</p>
+    <!-- Signature Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Signature</h2>
+          <p>Small details that show how I think and create.</p>
+        </div>
+
+        <div class="card-grid-3">
+          <div class="info-card">
+            <h3>Favorite question</h3>
+            <p class="quote-highlight">
+              What gets lost when a tool makes choices for us?
+            </p>
+            <p style="font-size: 0.9rem; margin-top: 10px;">
+              A guiding question for evaluating when to use automated systems versus human craft.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Go-to tool</h3>
+            <p class="quote-highlight">
+              Git for version control
+            </p>
+            <p style="font-size: 0.9rem; margin-top: 10px;">
+              Keeping track of iterations, testing new ideas safely, and documenting progress step by step.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Personal motto</h3>
+            <p class="quote-highlight">
+              AI is a tool. You are the author.
+            </p>
+            <p style="font-size: 0.9rem; margin-top: 10px;">
+              The defining lesson from Make 3 on human voice, editorial judgment, and intentional making.
+            </p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="card-grid">
-        <!-- Card 1 -->
-        <article class="card">
-          <div class="card-top-stripe stripe-purple"></div>
-          <div class="card-icon icon-purple">🚀</div>
-          <span class="card-tag tag-purple">Getting Started</span>
-          <h3 style="margin-top: 14px;">GitHub Desktop &amp; Git</h3>
+    <!-- Explore More Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Explore More</h2>
           <p>
-            Mastered version control basics: creating branches, writing meaningful commits, and syncing code to GitHub.
+            Browse the <a href="projects.html" style="color: var(--accent); font-weight: 600;">Projects page</a> for the full timeline of all 13 semester makes.
           </p>
-        </article>
-
-        <!-- Card 2 -->
-        <article class="card">
-          <div class="card-top-stripe stripe-cyan"></div>
-          <div class="card-icon icon-cyan">🎨</div>
-          <span class="card-tag tag-cyan">Visual Design</span>
-          <h3 style="margin-top: 14px;">Modern CSS &amp; Gradients</h3>
-          <p>
-            Vibrant multi-stop gradients, glassmorphic card effects, dynamic themes, and responsive design for every device.
+          <p style="color: var(--muted); font-size: 0.95rem; margin-top: 12px;">
+            Contact: <a href="mailto:tempes_j1@denison.edu" style="color: var(--accent); font-weight: 600;">tempes_j1@denison.edu</a> · Denison University DH101
           </p>
-        </article>
-
-        <!-- Card 3 -->
-        <article class="card">
-          <div class="card-top-stripe stripe-amber"></div>
-          <div class="card-icon icon-amber">⚡</div>
-          <span class="card-tag tag-amber">Interactivity</span>
-          <h3 style="margin-top: 14px;">Instant Dynamic Feedback</h3>
-          <p>
-            Interactive theme toggling and real-time color shifting powered by vanilla JavaScript with zero dependencies.
-          </p>
-        </article>
-
-        <!-- Card 4 -->
-        <article class="card">
-          <div class="card-top-stripe stripe-green"></div>
-          <div class="card-icon icon-green">🌱</div>
-          <span class="card-tag tag-green">Looking Ahead</span>
-          <h3 style="margin-top: 14px;">Future Creations</h3>
-          <p>
-            More web apps, coding experiments, portfolio projects, and creative ideas ready to be built and shared.
-          </p>
-        </article>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Site Footer -->
   <footer>
-    <div class="container">
-      <p>Built with ❤️ and vibrant colors by <strong>Jake Tempesta</strong>.</p>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Interactive JavaScript -->
+  <!-- Theme Toggle Script -->
   <script>
-    // Theme switching logic
-    const themeButtons = document.querySelectorAll('.theme-btn');
-    const statusText = document.getElementById('colorCounterText');
-    const themeNames = {
-      'default': 'Sunset Violet',
-      'ocean': 'Ocean Breeze',
-      'neon': 'Electric Neon',
-      'forest': 'Emerald Forest'
-    };
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
 
-    themeButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        const theme = button.getAttribute('data-set-theme');
-        
-        // Update active class on buttons
-        themeButtons.forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
 
-        // Apply theme to root
-        if (theme === 'default') {
-          document.documentElement.removeAttribute('data-theme');
-        } else {
-          document.documentElement.setAttribute('data-theme', theme);
-        }
+    // Check system preference or saved setting
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
 
-        if (statusText) {
-          statusText.textContent = `Currently enjoying the ${themeNames[theme] || 'Custom'} color scheme.`;
-        }
-      });
-    });
-
-    // Surprise Color Glow button
-    const surpriseBtn = document.getElementById('surpriseColorBtn');
-    const glow1 = document.querySelector('.glow-1');
-    const glow2 = document.querySelector('.glow-2');
-    const glow3 = document.querySelector('.glow-3');
-
-    const randomHues = [
-      ['#f43f5e', '#8b5cf6', '#06b6d4'],
-      ['#f59e0b', '#ec4899', '#3b82f6'],
-      ['#10b981', '#06b6d4', '#a855f7'],
-      ['#fb7185', '#38bdf8', '#fbbf24'],
-      ['#ec4899', '#f43f5e', '#84cc16']
-    ];
-    let hueIndex = 0;
-
-    surpriseBtn.addEventListener('click', () => {
-      hueIndex = (hueIndex + 1) % randomHues.length;
-      const [c1, c2, c3] = randomHues[hueIndex];
-      glow1.style.background = c1;
-      glow2.style.background = c2;
-      glow3.style.background = c3;
-      
-      surpriseBtn.style.transform = 'scale(1.08)';
-      setTimeout(() => {
-        surpriseBtn.style.transform = 'scale(1)';
-      }, 200);
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
     });
   </script>
 </body>
 </html>
-

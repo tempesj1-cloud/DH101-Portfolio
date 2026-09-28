@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Jake Tempesta | DH101 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html" class="active">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>About Me &amp; This Space</h1>
+        <p class="hero-lead">
+          Learning through iteration, questioning the tools we use, and building with purpose.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: start;">
+        <div>
+          <h2>Who I Am</h2>
+          <p style="margin-top: 14px; font-size: 1.05rem; line-height: 1.7; color: var(--muted);">
+            I am a student at Denison University currently enrolled in <strong>DH101: Introduction to Digital Humanities</strong>. This portfolio acts as my public digital laboratory—a space to document the creative, technical, and analytical projects built across the semester.
+          </p>
+          <p style="font-size: 1.05rem; line-height: 1.7; color: var(--muted);">
+            Digital Humanities isn’t just about learning computer software; it’s about critically interrogating how digital interfaces, algorithms, and media shape human culture, memory, and personal identity.
+          </p>
+
+          <h3 style="margin-top: 28px; margin-bottom: 12px;">Core Interests</h3>
+          <ul class="bio-bullets">
+            <li>Interactive web environments &amp; responsive UI systems</li>
+            <li>Digital photography, composition, and visual storytelling</li>
+            <li>Critical evaluation of AI and human authorship</li>
+            <li>Open-source collaboration using Git and GitHub</li>
+          </ul>
+        </div>
+
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow);">
+          <div style="width: 100%; aspect-ratio: 3 / 4; border-radius: var(--radius-sm); overflow: hidden; margin-bottom: 20px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);">
+            <img src="images/about-photo.jpg" alt="Jake Tempesta" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%;">
+          </div>
+          <h3>Jake Tempesta</h3>
+          <p style="color: var(--muted); font-size: 0.95rem; margin-top: 6px;">
+            Denison University · DH101 Portfolio Author
+          </p>
+          <div style="border-top: 1px solid var(--border); margin-top: 18px; padding-top: 14px; font-size: 0.92rem; color: var(--muted);">
+            <strong>Contact:</strong> <a href="mailto:tempes_j1@denison.edu" style="color: var(--accent);">tempes_j1@denison.edu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

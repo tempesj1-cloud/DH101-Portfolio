@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reflections — Jake Tempesta | DH101 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html" class="active">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Course Reflections</h1>
+        <p class="hero-lead">
+          Ongoing notes on what I’m learning, what surprised me, and how my perspective on digital making is evolving.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 820px;">
+        <article style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <span class="badge">Reflection 02</span>
+            <span style="font-size: 0.88rem; color: var(--muted);">Following Make 3</span>
+          </div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 12px;">Human Voice in the Age of Generative Media</h2>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Drawing the comic for Make 3 brought home a crucial point: when you ask AI to write or create without specific guidance, it averages out the internet and gives you something that sounds like everyone and nobody at the same time. The real work of digital humanities is resisting that averaging effect. Learning to "prompt smart and edit boldly" means treating tech as a collaborator, not a surrogate.
+          </p>
+        </article>
+
+        <article style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <span class="badge">Reflection 01</span>
+            <span style="font-size: 0.88rem; color: var(--muted);">Following Make 1 &amp; Make 2</span>
+          </div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 12px;">The Power of Ownership Over Digital Space</h2>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Building this website from scratch rather than relying on a closed platform like Instagram or a template farm gave me a renewed appreciation for open web standards. In Make 1 and Make 2, mastering Git version control and placing my own photos and files onto GitHub Pages demonstrated that digital identity is something we can consciously craft, host, and control.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

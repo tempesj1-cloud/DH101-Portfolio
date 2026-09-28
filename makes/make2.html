@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make 2: Outdoor Photo Series | Jake Tempesta</title>
+  <title>Make 2: Selfie | Jake Tempesta</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <!-- Ambient background glow blobs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="logo">
+        <span>✨</span> Jake Tempesta
+      </a>
+
+      <nav class="nav-links">
+        <a href="../index.html#makes" class="nav-link">Makes (13)</a>
+        <a href="index.html" class="nav-link">Project Index</a>
+        <a href="../index.html" class="nav-link">Home</a>
+      </nav>
+
+      <!-- Color Theme Switcher -->
+      <div class="theme-controls">
+        <span class="theme-label">Theme:</span>
+        <button class="theme-btn theme-btn-violet active" title="Sunset Violet Theme" data-set-theme="default"></button>
+        <button class="theme-btn theme-btn-ocean" title="Ocean Breeze Theme" data-set-theme="ocean"></button>
+        <button class="theme-btn theme-btn-neon" title="Electric Neon Theme" data-set-theme="neon"></button>
+        <button class="theme-btn theme-btn-forest" title="Emerald Forest Theme" data-set-theme="forest"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container project-page">
+    <a href="../index.html#makes" class="back-link">
+      <span>←</span> Back to All Makes
+    </a>
+
+    <!-- Project Hero Card -->
+    <article class="project-hero-card">
+      <div class="project-tags">
+        <span class="card-tag tag-purple">Make 2</span>
+        <span class="card-tag tag-photo">📸 Photo Series</span>
+        <span class="card-tag tag-photo">📸 Photos</span>
+        <span class="card-tag tag-completed">✓ Completed</span>
+      </div>
+      <h1>Make 2: Outdoor Photo Series</h1>
+      <h1>Selfie</h1>
+      <p class="project-meta">
+        The second project for Digital Humanities 101. This assignment explores portraiture, composition, and visual storytelling against natural mountain landscapes, featuring alpine trails and scenic forest backgrounds.
+        The second project for Digital Humanities 101. This self-portrait project explores personal identity, natural lighting, and landscape composition against mountain trails and pine forests.
+      </p>
+    </article>
+
+    <!-- Photo Gallery -->
+    <section class="gallery-section">
+      <div class="section-header" style="text-align: left; margin-bottom: 24px;">
+        <h2>Project Gallery</h2>
+        <p>Two selected compositions highlighting scale, landscape depth, and lighting.</p>
+        <p>Two selected self-portraits highlighting landscape depth, perspective, and natural light.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Photo 1 -->
+        <div class="gallery-item">
+          <div class="gallery-image-frame">
+            <a href="images/make2-photo1.jpg" target="_blank" title="View full resolution">
+              <img src="images/make2-photo1.jpg" alt="Jake hiking on a mountain trail overlooking an alpine valley and lake" loading="eager">
+            </a>
+          </div>
+          <div class="gallery-caption">
+            <div class="project-tags" style="margin-bottom: 8px;">
+              <span class="card-tag tag-cyan">Photo 01</span>
+              <span class="card-tag tag-cyan">Selfie 01</span>
+              <span class="card-tag tag-amber">Alpine Trail</span>
+            </div>
+            <h4>High Alpine Vista</h4>
+            <p>Selfie taken along a winding mountain ridge trail with pine trees, steep peaks, and a turquoise lake nestled in the valley below.</p>
+            <p>Selfie taken along a mountain ridge trail with pine trees, steep peaks, and a turquoise lake in the valley below.</p>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-item">
+          <div class="gallery-image-frame">
+            <a href="images/make2-photo2.jpg" target="_blank" title="View full resolution">
+              <img src="images/make2-photo2.jpg" alt="Jake outdoor portrait with lush pine forest and mountain cliffs" loading="eager">
+            </a>
+          </div>
+          <div class="gallery-caption">
+            <div class="project-tags" style="margin-bottom: 8px;">
+              <span class="card-tag tag-purple">Photo 02</span>
+              <span class="card-tag tag-purple">Selfie 02</span>
+              <span class="card-tag tag-green">Mountain Backdrop</span>
+            </div>
+            <h4>Scenic Valley Portrait</h4>
+            <p>Close portrait in natural afternoon light, framed against an expanse of evergreen trees and dramatic rocky mountain cliffs.</p>
+            <p>Close portrait in natural afternoon light, framed against evergreen trees and rocky cliffs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div style="margin-top: 60px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--border-color); padding-top: 28px;">
+      <a href="selfie.html" class="btn btn-secondary">
+        ← Previous: Make 1 (Selfie)
+      <a href="../index.html#makes" class="btn btn-secondary">
+        ← Back to All Makes
+      </a>
+      <a href="index.html" class="btn btn-primary">
+        Full Makes Directory →
+      <a href="make3.html" class="btn btn-primary">
+        Next: Make 3 (AI Day in DH!) →
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>Built with ❤️ and vibrant colors by <strong>Jake Tempesta</strong> &bull; DH101 Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    // Theme switching logic
+    const themeButtons = document.querySelectorAll('.theme-btn');
+    themeButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const theme = button.getAttribute('data-set-theme');
+        themeButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        if (theme === 'default') {
+          document.documentElement.removeAttribute('data-theme');
+        } else {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

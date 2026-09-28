@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make 2: Selfie &amp; Identity — Jake Tempesta | DH101</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="../index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 48px 0 64px;">
+    <a href="../projects.html" class="back-link">
+      <span>←</span> Back to Projects Timeline
+    </a>
+
+    <!-- Project Header -->
+    <article class="page-hero" style="padding-top: 12px;">
+      <div class="badge-row" style="margin-bottom: 16px;">
+        <span class="badge">Week 03</span>
+        <span class="badge">Make 2</span>
+        <span class="badge badge-success">✓ Completed</span>
+      </div>
+      <h1>Selfie &amp; Digital Identity</h1>
+      <p style="font-size: 1.15rem; color: var(--muted); max-width: 800px; line-height: 1.65;">
+        The second project for Digital Humanities 101. This self-portrait project explores personal identity, natural lighting, and landscape composition against mountain trails and pine forests.
+      </p>
+    </article>
+
+    <!-- Photo Gallery -->
+    <section class="section" style="border-top: none; padding-top: 0;">
+      <div class="section-header" style="margin-bottom: 24px;">
+        <h2>Selected Compositions</h2>
+        <p>Two selected self-portraits highlighting landscape depth, perspective, and natural light.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Photo 1 -->
+        <div class="gallery-item">
+          <div class="gallery-image-frame">
+            <a href="images/make2-photo1.jpg" target="_blank" title="Click to view full resolution">
+              <img src="images/make2-photo1.jpg" alt="Jake hiking on a mountain trail overlooking an alpine valley and lake" loading="eager">
+            </a>
+          </div>
+          <div class="gallery-caption">
+            <div class="badge-row" style="margin-bottom: 8px;">
+              <span class="badge">Photo 01</span>
+              <span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #d97706;">Alpine Trail</span>
+            </div>
+            <h4>High Alpine Vista</h4>
+            <p>Selfie taken along a mountain ridge trail with pine trees, steep peaks, and a turquoise lake in the valley below.</p>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-item">
+          <div class="gallery-image-frame">
+            <a href="images/make2-photo2.jpg" target="_blank" title="Click to view full resolution">
+              <img src="images/make2-photo2.jpg" alt="Jake outdoor portrait with lush pine forest and mountain cliffs" loading="eager">
+            </a>
+          </div>
+          <div class="gallery-caption">
+            <div class="badge-row" style="margin-bottom: 8px;">
+              <span class="badge">Photo 02</span>
+              <span class="badge" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-2);">Mountain Backdrop</span>
+            </div>
+            <h4>Scenic Valley Portrait</h4>
+            <p>Close portrait in natural afternoon light, framed against evergreen trees and rocky mountain cliffs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div style="margin-top: 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--border); padding-top: 24px;">
+      <a href="../projects.html" class="btn btn-secondary">
+        ← All Projects
+      </a>
+      <a href="make3.html" class="btn btn-primary">
+        Next: Make 3 (AI Day in DH!) →
+      </a>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>
