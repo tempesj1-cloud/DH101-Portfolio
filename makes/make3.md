@@ -29,4 +29,4 @@ Make 3 is a 6-panel digital comic exploring human-AI collaboration in the digita
 
 ---
 
-[← Previous: Make 2 (Selfie)](selfie.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
+[← Previous: Make 2 (Selfie)](selfie.md) | [Next: Make 4 (GIF)](make4.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)

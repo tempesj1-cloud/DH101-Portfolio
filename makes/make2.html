@@ -3,147 +3,181 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Make 2: Outdoor Photo Series | Jake Tempesta</title>
-  <title>Make 2: Selfie | Jake Tempesta</title>
+  <title>Make 2: Selfie &amp; Identity — Jake Tempesta | DH101</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <!-- Ambient background glow blobs -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
-  <div class="ambient-glow glow-3"></div>
-
-  <!-- Header & Navigation -->
-  <header>
-    <div class="container nav-wrapper">
-      <a href="../index.html" class="logo">
-        <span>✨</span> Jake Tempesta
-      </a>
-
-      <nav class="nav-links">
-        <a href="../index.html#makes" class="nav-link">Makes (13)</a>
-        <a href="index.html" class="nav-link">Project Index</a>
-        <a href="../index.html" class="nav-link">Home</a>
-      </nav>
-
-      <!-- Color Theme Switcher -->
-      <div class="theme-controls">
-        <span class="theme-label">Theme:</span>
-        <button class="theme-btn theme-btn-violet active" title="Sunset Violet Theme" data-set-theme="default"></button>
-        <button class="theme-btn theme-btn-ocean" title="Ocean Breeze Theme" data-set-theme="ocean"></button>
-        <button class="theme-btn theme-btn-neon" title="Electric Neon Theme" data-set-theme="neon"></button>
-        <button class="theme-btn theme-btn-forest" title="Emerald Forest Theme" data-set-theme="forest"></button>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="../index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
       </div>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" class="active">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </nav>
     </div>
   </header>
 
-  <main class="container project-page">
-    <a href="../index.html#makes" class="back-link">
-      <span>←</span> Back to All Makes
+  <main class="container" style="padding: 48px 0 64px;">
+    <a href="../projects.html" class="back-link">
+      <span>←</span> Back to Projects Timeline
     </a>
 
-    <!-- Project Hero Card -->
-    <article class="project-hero-card">
-      <div class="project-tags">
-        <span class="card-tag tag-purple">Make 2</span>
-        <span class="card-tag tag-photo">📸 Photo Series</span>
-        <span class="card-tag tag-photo">📸 Photos</span>
-        <span class="card-tag tag-completed">✓ Completed</span>
+    <!-- Project Header -->
+    <article class="page-hero" style="padding-top: 12px;">
+      <div class="badge-row" style="margin-bottom: 16px;">
+        <span class="badge">Week 03</span>
+        <span class="badge">Make 2</span>
+        <span class="badge badge-success">✓ Completed</span>
       </div>
-      <h1>Make 2: Outdoor Photo Series</h1>
-      <h1>Selfie</h1>
-      <p class="project-meta">
-        The second project for Digital Humanities 101. This assignment explores portraiture, composition, and visual storytelling against natural mountain landscapes, featuring alpine trails and scenic forest backgrounds.
-        The second project for Digital Humanities 101. This self-portrait project explores personal identity, natural lighting, and landscape composition against mountain trails and pine forests.
+      <h1>Selfie &amp; Digital Identity</h1>
+      <p style="font-size: 1.15rem; color: var(--muted); max-width: 820px; line-height: 1.65;">
+        This assignment explores self-portraiture, digital manipulation, and synthetic identity. By comparing an AI-edited photo of myself with an image generated entirely from keywords, this project investigates how algorithms represent human likeness versus algorithmic averages.
       </p>
     </article>
 
     <!-- Photo Gallery -->
-    <section class="gallery-section">
-      <div class="section-header" style="text-align: left; margin-bottom: 24px;">
-        <h2>Project Gallery</h2>
-        <p>Two selected compositions highlighting scale, landscape depth, and lighting.</p>
-        <p>Two selected self-portraits highlighting landscape depth, perspective, and natural light.</p>
+    <section class="section" style="border-top: none; padding-top: 0;">
+      <div class="section-header" style="margin-bottom: 24px;">
+        <h2>The Two Selfies Compared</h2>
+        <p>Comparing an authentic image edited with AI against a 100% text-generated synthetic portrait.</p>
       </div>
 
       <div class="gallery-grid">
-        <!-- Photo 1 -->
+        <!-- Photo 1: Real Photo edited with AI -->
         <div class="gallery-item">
           <div class="gallery-image-frame">
-            <a href="images/make2-photo1.jpg" target="_blank" title="View full resolution">
+            <a href="images/make2-photo1.jpg" target="_blank" title="Click to view full resolution">
               <img src="images/make2-photo1.jpg" alt="Jake hiking on a mountain trail overlooking an alpine valley and lake" loading="eager">
             </a>
           </div>
           <div class="gallery-caption">
-            <div class="project-tags" style="margin-bottom: 8px;">
-              <span class="card-tag tag-cyan">Photo 01</span>
-              <span class="card-tag tag-cyan">Selfie 01</span>
-              <span class="card-tag tag-amber">Alpine Trail</span>
+            <div class="badge-row" style="margin-bottom: 8px;">
+              <span class="badge" style="background: rgba(37, 99, 235, 0.15); color: var(--accent);">Real Photo</span>
+              <span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #d97706;">AI-Edited</span>
             </div>
             <h4>High Alpine Vista</h4>
-            <p>Selfie taken along a winding mountain ridge trail with pine trees, steep peaks, and a turquoise lake nestled in the valley below.</p>
-            <p>Selfie taken along a mountain ridge trail with pine trees, steep peaks, and a turquoise lake in the valley below.</p>
+            <p>
+              This is an authentic photo of me on a mountain hiking trail that was modified and enhanced using AI tools. My real facial structure, authentic expression, and actual surroundings remain the foundation of the image.
+            </p>
           </div>
         </div>
 
-        <!-- Photo 2 -->
+        <!-- Photo 2: 100% AI Generated from keywords -->
         <div class="gallery-item">
           <div class="gallery-image-frame">
-            <a href="images/make2-photo2.jpg" target="_blank" title="View full resolution">
-              <img src="images/make2-photo2.jpg" alt="Jake outdoor portrait with lush pine forest and mountain cliffs" loading="eager">
+            <a href="images/make2-photo2.jpg" target="_blank" title="Click to view full resolution">
+              <img src="images/make2-photo2.jpg" alt="AI generated portrait of young man in pine forest with cliffs" loading="eager">
             </a>
           </div>
           <div class="gallery-caption">
-            <div class="project-tags" style="margin-bottom: 8px;">
-              <span class="card-tag tag-purple">Photo 02</span>
-              <span class="card-tag tag-purple">Selfie 02</span>
-              <span class="card-tag tag-green">Mountain Backdrop</span>
+            <div class="badge-row" style="margin-bottom: 8px;">
+              <span class="badge" style="background: rgba(168, 85, 247, 0.15); color: #9333ea;">100% AI Generated</span>
+              <span class="badge" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-2);">From Text Keywords</span>
             </div>
             <h4>Scenic Valley Portrait</h4>
-            <p>Close portrait in natural afternoon light, framed against an expanse of evergreen trees and dramatic rocky mountain cliffs.</p>
-            <p>Close portrait in natural afternoon light, framed against evergreen trees and rocky cliffs.</p>
+            <p>
+              This image is completely synthetic—created entirely by AI using nothing but descriptive text keywords. It does not use my real face as a source; instead, the AI synthesized an imaginary person from internet data.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Critical Analysis Section -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Critical Analysis: The "Average" of the Internet</h2>
+        <p>Understanding why synthetic imagery looks familiar yet lacks personal reality.</p>
+      </div>
+
+      <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow);">
+        <h3 style="font-size: 1.3rem; margin-bottom: 14px;">Why It Looks Like Me, But Doesn't Look Like Me</h3>
+        <p style="color: var(--muted); line-height: 1.7; font-size: 1.02rem;">
+          In <strong>High Alpine Vista</strong>, the image starts with an actual camera capture of me on a hike. Even after applying AI editing tools to tweak lighting, textures, and backdrop details, my real facial identity, genuine expression, and personal presence remain visible.
+        </p>
+        <p style="color: var(--muted); line-height: 1.7; font-size: 1.02rem;">
+          In contrast, <strong>Scenic Valley Portrait</strong> was created entirely from scratch using only text prompts and keywords I provided. When looking at it, there is a strange tension: it clearly <em>does not look like me</em>, but at a glance, it <em>somewhat does</em>.
+        </p>
+        <p style="color: var(--muted); line-height: 1.7; font-size: 1.02rem;">
+          This happens because generative AI models do not understand who I am as an individual. When given descriptive keywords (such as hair color, age, gender, and outdoor settings), the model searches its training data and produces a statistical <strong>"average" of what it knows from the internet</strong>. It compiles common facial symmetries, popular portrait styles, and collective visual patterns associated with those keywords into an idealized archetype.
+        </p>
+
+        <div style="border-left: 3px solid var(--accent); padding-left: 18px; margin: 24px 0;">
+          <p style="font-weight: 600; font-size: 1.05rem; color: var(--ink); margin-bottom: 6px;">
+            Digital Humanities Takeaway
+          </p>
+          <p style="color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            AI models do not create unique identity; they produce algorithmic consensus. An image generated purely from keywords can mimic the general aesthetic of a selfie, but it replaces individual humanity with an average of online imagery.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- Bottom Navigation -->
-    <div style="margin-top: 60px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--border-color); padding-top: 28px;">
-      <a href="selfie.html" class="btn btn-secondary">
-        ← Previous: Make 1 (Selfie)
-      <a href="../index.html#makes" class="btn btn-secondary">
-        ← Back to All Makes
+    <div style="margin-top: 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--border); padding-top: 24px;">
+      <a href="../projects.html" class="btn btn-secondary">
+        ← All Projects
       </a>
-      <a href="index.html" class="btn btn-primary">
-        Full Makes Directory →
       <a href="make3.html" class="btn btn-primary">
         Next: Make 3 (AI Day in DH!) →
       </a>
     </div>
   </main>
 
-  <!-- Footer -->
+  <!-- Site Footer -->
   <footer>
-    <div class="container">
-      <p>Built with ❤️ and vibrant colors by <strong>Jake Tempesta</strong> &bull; DH101 Portfolio</p>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="../reflections.html">Reflections</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    // Theme switching logic
-    const themeButtons = document.querySelectorAll('.theme-btn');
-    themeButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        const theme = button.getAttribute('data-set-theme');
-        themeButtons.forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
 
-        if (theme === 'default') {
-          document.documentElement.removeAttribute('data-theme');
-        } else {
-          document.documentElement.setAttribute('data-theme', theme);
-        }
-      });
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
     });
   </script>
 </body>
