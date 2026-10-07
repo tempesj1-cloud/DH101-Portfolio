@@ -33,4 +33,4 @@ Web culture is heavily populated with shared stock reactions and pre-packaged GI
 
 ---
 
-[← Previous: Make 3 (Comic)](make3.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
+[← Previous: Make 3 (Comic)](make3.md) | [Next: Make 5 (Text Analysis)](make5.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
