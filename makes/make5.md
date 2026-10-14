@@ -36,5 +36,5 @@ A text analysis tool counts tokens and calculates mathematical proximities, but 
 
 ---
 
-[← Previous: Make 4 (GIF)](make4.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
+[← Previous: Make 4 (GIF)](make4.md) | [Next: Make 6 (Mapping AI)](make6.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
 
