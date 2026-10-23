@@ -47,3 +47,4 @@ Using both Google My Maps and Google Earth highlights how different cartographic
 ---
 
 [← Previous: Make 5 (Text Analysis)](make5.md) | [Back to Homepage](../index.html) | [Makes Directory](index.html)
+

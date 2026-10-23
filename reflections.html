@@ -42,7 +42,49 @@
 
     <section class="section">
       <div class="container" style="max-width: 820px;">
-        <article style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+        <article class="reflection-card" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <span class="badge">Reflection 05</span>
+            <span style="font-size: 0.88rem; color: var(--muted);">Following Make 6 · Week 7</span>
+          </div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 12px;">The Cloud Has an Address</h2>
+          <p style="color: var(--muted); line-height: 1.7;">
+            When I started Make 6, I pictured AI as something that lives nowhere. You type a prompt, an answer shows up, and that's it. Putting pins on a map changed that fast. The data centers landed in Northern Virginia, Oregon, and Europe. The lithium came from salt flats in Chile and the cobalt from mines in the DRC. The people labeling training data showed up in Kenya, the Philippines, and Latin America. Once every piece had a pin, the "cloud" looked a lot more like a factory spread across the whole planet.
+          </p>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Using two tools showed me two different ways of seeing. Google My Maps was good for sorting. I could put compute, extraction, cables, and labor on their own layers and turn them on and off to compare. Google Earth was better for feeling the distance. Flying from a data center in Virginia down to a mine in South America makes it obvious how far apart the people who use AI are from the places that pay for it.
+          </p>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Since I'm into economics, the map read like a supply chain diagram to me. Every answer a chatbot gives has costs in energy, water, minerals, and someone's hours of work, and most of those costs land far away from the person typing. A map doesn't fix that, but it makes it hard to pretend it isn't there.
+          </p>
+          <p style="color: var(--muted); line-height: 1.7;">
+            The biggest thing I took from this make is that where something happens matters as much as what happens. Next time I hear "the cloud," I'll think about where it's plugged in.
+          </p>
+        </article>
+
+        <article class="reflection-card" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <span class="badge">Reflection 04</span>
+            <span style="font-size: 0.88rem; color: var(--muted);">Following Make 5 · Week 6</span>
+          </div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 12px;">Counting Words Isn't Reading</h2>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Running <em>The Cask of Amontillado</em> through Voyant Tools felt like watching game film from the sky cam. You don't see every detail, but you see the formation. Tracking "said," "amontillado," and "ugh" in the Links graph showed how much of Poe's story runs on conversation, with the wine pulling everything toward it. But Voyant only counts words and measures how close they sit to each other. It can't tell that Montresor is lying the whole time, or that the friendly talk is a trap. That part still takes a person reading closely. Distant reading gave me the map. Close reading told me what was actually going on.
+          </p>
+        </article>
+
+        <article class="reflection-card" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <span class="badge">Reflection 03</span>
+            <span style="font-size: 0.88rem; color: var(--muted);">Following Make 4 · Week 5</span>
+          </div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 12px;">Why the Loop Is the Point</h2>
+          <p style="color: var(--muted); line-height: 1.7;">
+            Making the "One More Rep" GIF taught me that a loop isn't just a short video. One frame of a lineman hitting a sled is a highlight. Loop it, and it turns into practice. I play defensive line at Denison, so I know "one more rep" is never really one more, and the GIF makes that promise impossible to believe. The caption climbing from "one more rep" to "AGAIN" and then resetting is the joke, but it's also the truth about training. Code drew every frame exactly the same, with no fatigue and no bad reps. That's why it needed my experience behind it. The code couldn't know why the caption is funny.
+          </p>
+        </article>
+
+        <article class="reflection-card" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span class="badge">Reflection 02</span>
             <span style="font-size: 0.88rem; color: var(--muted);">Following Make 3</span>
@@ -53,7 +95,7 @@
           </p>
         </article>
 
-        <article style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
+        <article class="reflection-card" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); margin-bottom: 28px;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span class="badge">Reflection 01</span>
             <span style="font-size: 0.88rem; color: var(--muted);">Following Make 1 &amp; Make 2</span>
@@ -110,5 +152,6 @@
       localStorage.setItem('theme', newDark ? 'dark' : 'light');
     });
   </script>
+  <script src="site.js"></script>
 </body>
 </html>

@@ -34,6 +34,7 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="container">
+        <span class="eyebrow"><span class="pulse-dot"></span> Fall 2026 · Denison University · DH101</span>
         <h1>Thinking with code, making with intent</h1>
         <p class="hero-lead">
           My name is Jake Tempesta, and this portfolio tracks how I explore digital humanities, web design, and human creativity through projects, visual experiments, and reflective makes. The work is about choices — what to include, what to question, and how to keep human meaning at the center of technology.
@@ -47,8 +48,33 @@
           <a href="#featured-projects" class="btn btn-primary">View my work ↓</a>
           <a href="projects.html" class="btn btn-secondary">All 13 Makes →</a>
         </div>
+        <div class="stat-row" aria-label="Semester progress">
+          <div class="stat">
+            <div class="stat-num">6</div>
+            <div class="stat-label">makes shipped</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">7</div>
+            <div class="stat-label">weeks in</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">46%</div>
+            <div class="stat-label">of the semester's makes</div>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuenow="6" aria-valuemin="0" aria-valuemax="13" aria-label="6 of 13 makes complete">
+            <div class="progress-fill" style="width: 46%;"></div>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- Tools ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML &amp; CSS</span><span>Git &amp; GitHub</span><span>Digital Identity</span><span>Comics</span><span>GIF Remix</span><span>Voyant Tools</span><span>Distant Reading</span><span>Google My Maps</span><span>Google Earth</span><span>AI Ethics</span>
+        <span>HTML &amp; CSS</span><span>Git &amp; GitHub</span><span>Digital Identity</span><span>Comics</span><span>GIF Remix</span><span>Voyant Tools</span><span>Distant Reading</span><span>Google My Maps</span><span>Google Earth</span><span>AI Ethics</span>
+      </div>
+    </div>
 
     <!-- About This Portfolio Section -->
     <section class="section">
@@ -73,8 +99,8 @@
         <div class="project-cards">
           <!-- Make 1 -->
           <article class="project-card">
-            <div class="project-card-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(16, 185, 129, 0.15)); font-size: 3rem;">
-              💻
+            <div class="project-card-media">
+              <img src="images/make1-site.jpg" alt="Screenshot of this portfolio homepage" loading="lazy">
             </div>
             <div class="project-card-body">
               <div class="badge-row">
@@ -159,6 +185,90 @@
               </a>
             </div>
           </article>
+
+          <!-- Make 5: Text & Distant Reading -->
+          <article class="project-card">
+            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(147, 51, 234, 0.15), rgba(37, 99, 235, 0.15)); font-size: 3rem;">
+              <span>📊</span>
+            </div>
+            <div class="project-card-body">
+              <div class="badge-row">
+                <span class="badge">Week 06</span>
+                <span class="badge">Make 5</span>
+                <span class="badge badge-success">✓ Completed</span>
+              </div>
+              <h3>Text &amp; Distant Reading</h3>
+              <p>
+                Interactive Voyant Tools collocates and link networks analyzing dialogue patterns in Edgar Allan Poe's <em>The Cask of Amontillado</em>.
+              </p>
+              <a href="makes/make5.html" class="project-card-footer">
+                <span>Explore text analysis</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Make 6: Mapping AI Worlds -->
+          <article class="project-card">
+            <div class="project-card-media">
+              <img src="images/make6-map.jpg" alt="Google My Map: The Hidden Geography of AI, with pins on data centers, mines and labor hubs worldwide" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="badge-row">
+                <span class="badge">Week 07</span>
+                <span class="badge">Make 6</span>
+                <span class="badge badge-success">✓ Completed</span>
+              </div>
+              <h3>Mapping AI Worlds</h3>
+              <p>
+                Interactive spatial mapping of planetary AI infrastructure using Google My Maps and Google Earth 3D flyovers.
+              </p>
+              <a href="makes/make6.html" class="project-card-footer">
+                <span>Explore interactive map</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Map Feature -->
+    <section class="section" id="live-map">
+      <div class="container">
+        <div class="section-header">
+          <h2>Explore the Map</h2>
+          <p>My latest make, live. Zoom, click a pin, and follow where AI actually lives.</p>
+        </div>
+
+        <div class="map-feature">
+          <div class="map-feature-frame">
+            <iframe
+              src="https://www.google.com/maps/d/embed?mid=1p_UO81Kg52ouUVFO5pS4oDXsPDQjxwU&ehbc=2E312F"
+              title="Mapping AI Worlds: interactive Google My Map by Jake Tempesta"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+
+          <div class="map-feature-info">
+            <div class="badge-row">
+              <span class="badge">Week 07</span>
+              <span class="badge">Make 6</span>
+            </div>
+            <h3>Mapping AI Worlds</h3>
+            <p>The "cloud" has an address. Each layer pins down a piece of the physical world AI runs on.</p>
+            <ul class="map-legend">
+              <li><span>⚡</span> Compute &amp; data centers</li>
+              <li><span>⛏️</span> Extraction &amp; supply chains</li>
+              <li><span>🌐</span> Fiber &amp; subsea cables</li>
+              <li><span>👥</span> Human labor hubs</li>
+            </ul>
+            <div class="hero-cta-row">
+              <a href="makes/make6.html" class="btn btn-primary">Full project →</a>
+              <a href="https://earth.google.com/earth/d/19dd2wYMC86CcPmXDFyL2IlQjQlAd4Koi?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">3D in Google Earth ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -303,5 +413,6 @@
       localStorage.setItem('theme', newDark ? 'dark' : 'light');
     });
   </script>
+  <script src="site.js"></script>
 </body>
 </html>
