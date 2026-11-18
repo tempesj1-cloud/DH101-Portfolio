@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainability &amp; Ethics — Jake Tempesta | DH 101 Portfolio 1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="nav-left">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span id="theme-icon">🌙</span> <span id="theme-text">Dark mode</span>
+        </button>
+        <h1 class="brand">
+          <a href="index.html">
+            DH101 <span class="brand-badge">Portfolio</span>
+          </a>
+        </h1>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="sustainability.html" class="active">Sustainability</a>
+        <a href="reflections.html">Reflections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow"><span class="pulse-dot"></span> Sustainability &amp; Ethics</span>
+        <h1>What Does AI Cost the Planet?</h1>
+        <p class="hero-lead">
+          A look at the carbon cost of training a large AI model, why the cost of a single prompt is so hard to pin down, and what the headline numbers leave out.
+        </p>
+
+        <div class="stat-row" aria-label="Key numbers">
+          <div class="stat">
+            <div class="stat-num">552 t</div>
+            <div class="stat-label">CO₂e to train GPT-3 once</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">1,287</div>
+            <div class="stat-label">MWh of electricity used in that run</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">~150×</div>
+            <div class="stat-label">gap between two per-prompt estimates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Research -->
+    <section class="section">
+      <div class="container" style="max-width: 820px;">
+        <div class="section-header">
+          <h2>My Research</h2>
+        </div>
+        <p class="prose">
+          I looked at the carbon cost of training a large AI model. The best measured number I found is <strong>552 tons of CO₂e to train GPT-3 once</strong>, from a 2021 paper by Google and UC Berkeley researchers (Patterson et al.). That equals about 560 one-way flights from New York to London, 120 cars driven for a year, or 25,000 tree-years of absorption.
+        </p>
+        <p class="prose">
+          The cost of a single prompt is much harder to pin down. The handout estimate is <strong>4.55 g of CO₂ per query</strong>, while Google measured <strong>0.03 g for a median Gemini prompt</strong>. Training is only part of the picture, since it leaves out chip manufacturing, water for cooling, and everyday use.
+        </p>
+      </div>
+    </section>
+
+    <!-- Comparisons -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What 552 Tons Looks Like</h2>
+          <p>A ton of CO₂ is hard to picture, so here's the same number translated three ways, with the per-unit assumption behind each one.</p>
+        </div>
+        <div class="card-grid-3">
+          <article class="info-card equiv-card">
+            <div class="equiv-icon" aria-hidden="true">✈️</div>
+            <div class="equiv-num">~560</div>
+            <h3>One-way flights, NYC → London</h3>
+            <p>At roughly 1 ton of CO₂ per passenger for a transatlantic economy seat. One training run is about a full widebody jet's worth of people flying across the ocean, twice.</p>
+          </article>
+          <article class="info-card equiv-card">
+            <div class="equiv-icon" aria-hidden="true">🚗</div>
+            <div class="equiv-num">~120</div>
+            <h3>Cars driven for a year</h3>
+            <p>Using the EPA figure of about 4.6 tons of CO₂ per typical passenger car per year. That's roughly every car in a small-town neighborhood for twelve months.</p>
+          </article>
+          <article class="info-card equiv-card">
+            <div class="equiv-icon" aria-hidden="true">🌳</div>
+            <div class="equiv-num">~25,000</div>
+            <h3>Tree-years of absorption</h3>
+            <p>Assuming a mature tree pulls about 22 kg of CO₂ out of the air per year. You'd need 25,000 trees working for a whole year to soak up one run.</p>
+          </article>
+        </div>
+        <p class="fine-print">
+          These are rough conversions meant for scale, not precision. Flight emissions in particular vary a lot by aircraft, seat class, and whether you count non-CO₂ warming effects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Per-prompt puzzle -->
+    <section class="section">
+      <div class="container" style="max-width: 900px;">
+        <div class="section-header">
+          <h2>The Per-Prompt Puzzle</h2>
+          <p>Two credible-sounding numbers for the same thing, about 150 times apart.</p>
+        </div>
+
+        <div class="panel-card compare-panel">
+          <div class="compare-row">
+            <div class="compare-label">
+              <span>Handout estimate</span>
+              <strong>4.55 g</strong>
+            </div>
+            <div class="compare-track"><div class="compare-bar compare-bar-warm" style="width: 100%;"></div></div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-label">
+              <span>Google, median Gemini text prompt (2025)</span>
+              <strong>0.03 g</strong>
+            </div>
+            <div class="compare-track"><div class="compare-bar" style="width: 0.66%;"></div></div>
+          </div>
+          <p class="fine-print" style="margin-top: 14px;">Bars drawn to scale. The Google bar is barely visible on purpose.</p>
+        </div>
+
+        <h3 class="sub-h">Why are they so different?</h3>
+        <div class="card-grid-2">
+          <div class="info-card">
+            <h3>Different models</h3>
+            <p>A small, efficient model answering a short question uses far less compute than a large model writing a long answer or "reasoning" for a while first. A "median prompt" hides the expensive tail.</p>
+          </div>
+          <div class="info-card">
+            <h3>Different boundaries</h3>
+            <p>Some estimates count only the chip running the model. Others add cooling, idle servers kept ready for traffic spikes, and data center overhead. Where you draw the line changes the answer.</p>
+          </div>
+          <div class="info-card">
+            <h3>Different electricity</h3>
+            <p>The same computation emits much more on a coal-heavy grid than on hydro or wind. Google also uses "market-based" accounting that credits its clean-energy purchases, which lowers its number.</p>
+          </div>
+          <div class="info-card">
+            <h3>Who's measuring</h3>
+            <p>Google's figure comes from real production data, which outsiders can't see. Independent estimates have to work backward from guesses. The company with the best data also has a reason to report a low number.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-h">Try it: what does my own use add up to?</h3>
+        <div class="panel-card calc-panel">
+          <label for="prompt-slider" class="calc-label">
+            Prompts per day: <strong id="prompt-count">20</strong>
+          </label>
+          <input type="range" id="prompt-slider" min="1" max="200" value="20" aria-describedby="calc-out">
+          <div class="calc-grid" id="calc-out" aria-live="polite">
+            <div class="stat">
+              <div class="stat-num" id="calc-high">33.2 kg</div>
+              <div class="stat-label">per year at 4.55 g/prompt<br><span id="calc-high-miles">≈ 83 miles of driving</span></div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" id="calc-low">0.22 kg</div>
+              <div class="stat-label">per year at 0.03 g/prompt<br><span id="calc-low-miles">≈ 0.5 miles of driving</span></div>
+            </div>
+          </div>
+          <p class="fine-print">Driving comparison uses the EPA average of about 400 g CO₂ per mile for a passenger car.</p>
+        </div>
+
+        <p class="prose" style="margin-top: 28px;">
+          The slider shows the strange thing about per-prompt numbers. For one person, even the high estimate is small, less than a couple of road trips a year. The problem is scale. At 4.55 g, it would take about <strong>121 million prompts</strong> to match the 552 tons of one GPT-3 training run. At 0.03 g it would take about <strong>18 billion</strong>. Popular chatbots now handle billions of prompts a week, so either way, everyday use catches up to the training cost quickly and then keeps going.
+        </p>
+      </div>
+    </section>
+
+    <!-- What's left out -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What the Training Number Leaves Out</h2>
+          <p>552 tons is the electricity burned during one training run. It's the most measurable piece, not the whole footprint.</p>
+        </div>
+        <div class="card-grid-3">
+          <article class="info-card">
+            <h3>🔧 Making the chips</h3>
+            <p>GPUs and servers carry "embodied" carbon from mining, manufacturing, and shipping before they're ever switched on. When researchers measured the open BLOOM model, adding hardware manufacturing and idle power roughly <strong>doubled</strong> its footprint compared to training electricity alone.</p>
+          </article>
+          <article class="info-card">
+            <h3>💧 Water for cooling</h3>
+            <p>Data centers evaporate water to stay cool. A 2023 UC Riverside study estimated that training GPT-3 in Microsoft's U.S. data centers could have used around <strong>700,000 liters</strong> of fresh water on-site. Google puts a median Gemini prompt at about 0.26 mL, or five drops.</p>
+          </article>
+          <article class="info-card">
+            <h3>📱 Everyday use</h3>
+            <p>Training happens once. Answering prompts happens forever. Google researchers reported that from 2019 to 2021, about <strong>three-fifths</strong> of its machine-learning energy went to running models (inference), not training them.</p>
+          </article>
+          <article class="info-card">
+            <h3>🔁 Experiments &amp; retraining</h3>
+            <p>A published training run is the final attempt. Before it come many test runs, failed runs, and tuning sweeps that rarely get reported. Models are also replaced every year or two, so the cost repeats.</p>
+          </article>
+          <article class="info-card">
+            <h3>📍 Where it runs</h3>
+            <p>The same 2021 paper found that choosing an efficient model, efficient hardware, and a clean-energy data center could cut emissions by roughly <strong>100 to 1,000 times</strong>. Location is a choice, not a fixed fact.</p>
+          </article>
+          <article class="info-card">
+            <h3>🔒 What isn't disclosed</h3>
+            <p>GPT-3 is from 2020. For most newer frontier models, companies haven't published training energy at all. The best number I could find is five years old because newer ones are mostly secret.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ethics -->
+    <section class="section">
+      <div class="container" style="max-width: 820px;">
+        <div class="section-header">
+          <h2>The Ethics Question: Who Pays?</h2>
+        </div>
+        <p class="prose">
+          In <a href="reflections.html" class="inline-link">Reflection 05</a> I wrote that "the cloud has an address." Mapping AI's supply chain in Make 6 showed data centers in Virginia and Oregon, lithium in Chile, cobalt in the DRC, and data labelers in Kenya and the Philippines. The carbon research fits the same pattern. The people who get the benefit of a quick answer are usually not the people living next to the power plant, the water-stressed data center, or the mine.
+        </p>
+        <p class="prose">
+          From an economics angle, this is a textbook externality. The cost of each prompt doesn't show up in the price, which is often zero for the user. When something feels free, people use more of it, and the cost gets pushed onto someone else, including future people dealing with a warmer climate.
+        </p>
+        <div class="quote-block">
+          <p>The problem isn't that one prompt is expensive. It's that nobody sees the bill, so nobody has a reason to think about it.</p>
+        </div>
+        <p class="prose">
+          It would be easy to swing too far the other way. Per prompt, AI is small next to driving, flying, or eating beef, and guilt about individual queries isn't the most useful response. The bigger questions are about the system: whether companies disclose real numbers, where they build, what energy they buy, and whether "bigger model" keeps being the default answer.
+        </p>
+      </div>
+    </section>
+
+    <!-- Commitments -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What I'm Taking From This</h2>
+        </div>
+        <div class="card-grid-3">
+          <div class="info-card">
+            <h3>Use AI on purpose</h3>
+            <ul>
+              <li>Ask one clear prompt instead of ten vague ones</li>
+              <li>Skip AI when a search or my own notes would work</li>
+              <li>Don't regenerate images or long outputs just to see options</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Read numbers critically</h3>
+            <ul>
+              <li>Ask who measured it and what they counted</li>
+              <li>Notice when a "median" hides the expensive cases</li>
+              <li>Cite sources, the same way I do in every make</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Push for disclosure</h3>
+            <ul>
+              <li>Prefer tools whose makers publish energy and water data</li>
+              <li>Treat "we can't share that" as information too</li>
+              <li>Keep the costs visible when I talk about AI in DH</li>
+            </ul>
+          </div>
+        </div>
+        <p class="prose" style="margin-top: 28px; max-width: 820px;">
+          This page connects to my broader <a href="how-i-use-ai.html" class="inline-link">AI &amp; Ethics</a> principles. Transparency there meant crediting AI for its role in my work. Here it means being honest about what that work costs.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sources -->
+    <section class="section">
+      <div class="container" style="max-width: 820px;">
+        <div class="section-header">
+          <h2>Sources</h2>
+        </div>
+        <ol class="source-list">
+          <li>Patterson, D., Gonzalez, J., Le, Q., et al. (2021). <em>Carbon Emissions and Large Neural Network Training.</em> arXiv:2104.10350. Google &amp; UC Berkeley. Source of the 552 t CO₂e and 1,287 MWh GPT-3 figures and the 100–1,000× reduction finding.</li>
+          <li>Patterson, D., et al. (2022). <em>The Carbon Footprint of Machine Learning Training Will Plateau, Then Shrink.</em> IEEE Computer. Source of the inference share of Google's ML energy.</li>
+          <li>Elsworth, C., et al. (2025). <em>Measuring the Environmental Impact of Delivering AI at Google Scale.</em> Google. Source of the 0.03 g CO₂e and 0.26 mL water per median Gemini text prompt.</li>
+          <li>Li, P., Yang, J., Islam, M. A., &amp; Ren, S. (2023). <em>Making AI Less "Thirsty": Uncovering and Addressing the Secret Water Footprint of AI Models.</em> UC Riverside. arXiv:2304.03271.</li>
+          <li>Luccioni, A. S., Viguier, S., &amp; Ligozat, A.-L. (2022). <em>Estimating the Carbon Footprint of BLOOM, a 176B Parameter Language Model.</em> arXiv:2211.02001.</li>
+          <li>U.S. EPA. <em>Greenhouse Gas Emissions from a Typical Passenger Vehicle.</em> Source of the ~4.6 t/year and ~400 g/mile figures.</li>
+          <li>DH 101 class handout. Source of the 4.55 g CO₂ per query estimate.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Jake Tempesta · Built for DH101 at Denison University</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="how-i-use-ai.html">AI &amp; Ethics</a>
+        <a href="sustainability.html">Sustainability</a>
+        <a href="reflections.html">Reflections</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeText.textContent = 'Light mode';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeText.textContent = 'Dark mode';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialDark);
+
+    themeToggle.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const newDark = !isCurrentlyDark;
+      applyTheme(newDark);
+      localStorage.setItem('theme', newDark ? 'dark' : 'light');
+    });
+
+    // Personal prompt-footprint calculator
+    const slider = document.getElementById('prompt-slider');
+    const fmtKg = (g) => {
+      const kg = g / 1000;
+      return (kg >= 10 ? kg.toFixed(1) : kg.toFixed(2)) + ' kg';
+    };
+    const fmtMiles = (g) => {
+      const miles = g / 400;
+      return '≈ ' + (miles >= 10 ? Math.round(miles) : miles.toFixed(1)) + ' miles of driving';
+    };
+    function updateCalc() {
+      const perDay = Number(slider.value);
+      const high = perDay * 365 * 4.55;
+      const low = perDay * 365 * 0.03;
+      document.getElementById('prompt-count').textContent = perDay;
+      document.getElementById('calc-high').textContent = fmtKg(high);
+      document.getElementById('calc-low').textContent = fmtKg(low);
+      document.getElementById('calc-high-miles').textContent = fmtMiles(high);
+      document.getElementById('calc-low-miles').textContent = fmtMiles(low);
+    }
+    slider.addEventListener('input', updateCalc);
+    updateCalc();
+  </script>
+  <script src="site.js"></script>
+</body>
+</html>

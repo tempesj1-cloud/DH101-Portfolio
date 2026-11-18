@@ -1466,3 +1466,155 @@ footer::before {
     align-items: flex-start;
   }
 }
+
+/* ==========================================================================
+   Sustainability & Ethics page
+   ========================================================================== */
+.prose {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.prose strong {
+  color: var(--ink);
+}
+
+.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
+.fine-print {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.sub-h {
+  margin: 40px 0 16px;
+  font-size: 1.3rem;
+}
+
+.card-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.equiv-icon {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.equiv-num {
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.compare-panel,
+.calc-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.compare-row + .compare-row {
+  margin-top: 20px;
+}
+
+.compare-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.compare-label strong {
+  color: var(--ink);
+  font-family: var(--font-heading);
+  white-space: nowrap;
+}
+
+.compare-track {
+  height: 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  overflow: hidden;
+}
+
+.compare-bar {
+  height: 100%;
+  min-width: 4px;
+  border-radius: inherit;
+  background: var(--grad);
+}
+
+.compare-bar-warm {
+  background: var(--grad-warm);
+}
+
+.calc-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.calc-label strong {
+  color: var(--ink);
+  font-size: 1.1rem;
+}
+
+.calc-panel input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.quote-block {
+  margin: 28px 0;
+  padding: 20px 24px;
+  background: var(--surface);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  box-shadow: var(--shadow);
+}
+
+.quote-block p {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.source-list {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
