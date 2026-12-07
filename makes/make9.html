@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make 9: Film Don't Lie — Jake Tempesta | DH101</title>
+<style>
+:root{--bg:#f6f4ef;--ink:#1b1d1f;--muted:#5b6066;--line:#d9d4c9;--card:#fff;--accent:#b5361f;--field:#1f4d2e}
+@media (prefers-color-scheme:dark){:root{--bg:#141615;--ink:#ecebe6;--muted:#a3a7ab;--line:#33372f;--card:#1c1f1d;--accent:#ff7a5c;--field:#7fc493}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.5rem 1rem;z-index:10}
+.skip:focus{left:1rem;top:1rem}
+header,main{max-width:860px;margin:0 auto;padding:0 16px}
+header{padding-top:3rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+h1{font:700 clamp(1.8rem,5vw,2.7rem)/1.15 system-ui,-apple-system,sans-serif;margin:0 0 .6rem;letter-spacing:-.01em}
+.byline{font:500 .95rem system-ui,sans-serif;color:var(--muted);margin:0}
+nav ul{list-style:none;padding:0;margin:1.25rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
+nav a{display:inline-block;font:600 .85rem system-ui,sans-serif;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;color:var(--ink);background:var(--card)}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+.game{margin:2rem 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000}
+.game iframe{display:block;width:100%;height:min(85vh,760px);min-height:520px;border:0}
+section{padding:1.5rem 0 1rem;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0;padding-bottom:4rem}
+h2{font:700 1.5rem/1.2 system-ui,-apple-system,sans-serif;margin:0 0 1rem;color:var(--field)}
+h3{font:700 1.05rem/1.3 system-ui,-apple-system,sans-serif;margin:1.6rem 0 .5rem}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;vertical-align:top}
+th{font-family:system-ui,sans-serif;font-size:.85rem}
+
+.backbar{max-width:860px;margin:0 auto;padding:20px 20px 0}.backbar a{font-weight:700;text-decoration:none}.backbar a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="backbar"><a href="../projects.html#make-09">← Back to Projects</a></div>
+<header>
+<h1>Make 10: Film Don't Lie — Statements</h1>
+<p class="byline">Nov 4, 2026 · @Jake Tempesta</p>
+<nav aria-label="Page sections">
+<ul>
+<li><a href="#design">Design Statement</a></li>
+<li><a href="#ai">How I Use AI</a></li>
+<li><a href="#artist">Artist Statement</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<div class="game">
+<iframe src="film-dont-lie-game.html" title="Film Don't Lie — Twine game" allow="fullscreen"></iframe>
+</div>
+<noscript><p>This game needs JavaScript to play.</p></noscript>
+
+<section id="design" aria-labelledby="design-h">
+<h2 id="design-h">Design Statement</h2>
+<p>Film Don't Lie is a short Twine game about what happens when an AI starts grading football film. You play #94, a defensive lineman. One Monday, Coach rolls out TAPE, an AI that grades every snap and helps set the depth chart. Over one week of practice, you decide how much to trust it.</p>
+<p>The game is about how people hand their judgment over to AI without ever making one big decision to do it. Nobody in the story says "let the computer run the team." It happens one small moment at a time.</p>
+<p>The player makes four choices. TAPE gives your best rep a bad grade because it tagged the play wrong. Then it tells you to change your stance to match its model. A freshman asks how to trick the camera. Finally, Coach asks whether TAPE's depth chart ranking is right. Each time, you can go along with the AI or trust your own read on football.</p>
+<p>The choice I think matters most is the last one at the depth chart. It's the first time all week anyone asks what you think. If you've been going along with TAPE the whole time, saying "the numbers are the numbers" feels natural. That's the point.</p>
+<p>The main mechanic is a hidden trust meter. Every time you defer to TAPE, a variable goes up by one. You never see it during the game. At the end, the game shows your trust rating out of four and a status like "Fully compliant." The AI was grading you the whole time, not just your film.</p>
+<p>This is the game's procedural rhetoric. The rules make the argument: no single choice feels like a big deal, but they add up. There are three endings based on your score. The "Optimized" ending gets you the start, but you don't recognize yourself on tape. The "Off Script" ending costs you the start but gets Coach to add a human notes column. Playing it your way costs something, and the game makes you feel that trade-off.</p>
+</section>
+
+<section id="ai" aria-labelledby="ai-h">
+<h2 id="ai-h">How I Use AI</h2>
+<h3>Tools</h3>
+<p>Twine 2 (Harlowe 3.3.9): the game engine and editor at twinery.org</p>
+<h3>What I asked AI to do</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col">Task</th><th scope="col">What I asked for</th><th scope="col">What I did</th></tr></thead>
+<tbody>
+<tr><td>Concept</td><td>Ask me questions and give me game ideas tied to my life</td><td>Picked the AI Film Room concept, Twine, and the hidden trust meter mechanic</td></tr>
+<tr><td>Code</td><td>Write the Harlowe code for the trust variable and endings</td><td>Tested paths in Twine</td></tr>
+<tr><td>Visuals</td><td>"Can you add some visuals?"</td><td>Asked for them; Claude designed the field screen, grade card, stance diagram, camera view, depth chart, and trust meter</td></tr>
+</tbody>
+</table>
+</div>
+<h3>What I kept, changed, or cut</h3>
+<p>I kept the overall concept, the four choices, and the three endings. Did not cut much but did add images to make the game more interactive.</p>
+<h3>My AI policy</h3>
+<p>I use AI as a teammate, not a substitute. I make the calls on concept and direction, and I check the final product. I'm open about what AI did and what I did. Every make lists exactly which parts AI generated, because being clear about it is part of the work.</p>
+</section>
+
+<section id="artist" aria-labelledby="artist-h">
+<h2 id="artist-h">Artist Statement</h2>
+<p>The biggest thing I learned about games is that the rules can make the argument for you. In Film Don't Lie, no character says "don't hand your judgment to AI." The hidden trust meter says it instead. Every time you go along with TAPE, it quietly counts. At the end it tells you how compliant you were. That's procedural rhetoric: the player feels the point instead of just reading it.</p>
+<p>As a static story, this would just be a lineman slowly trusting a machine, and you could judge him from the outside. In the game you make those choices yourself, so the ending lands on you. The "Fully compliant" screen hits differently when you're the one who clicked every option.</p>
+<p>The hardest part of interactive narrative was making choices that actually matter, not fake choices. Every path had to connect, and every choice had to feed the ending.</p>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make 12: How We Used to Ask — Jake Tempesta | DH101</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;color:#1b2430;background:#f6f4ee}
+.skip{position:absolute;left:-999px;top:0;background:#14304d;color:#fff;padding:10px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+a{color:#0b57d0}
+a:focus-visible,iframe:focus-visible,button:focus-visible{outline:3px solid #f2b134;outline-offset:3px}
+header{background:#14304d;color:#fff;padding:28px 20px}
+header .in,main,.wrap{max-width:1000px;margin:0 auto}
+h1{margin:0;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2}
+.facts{list-style:none;margin:16px 0 0;padding:0;font-size:.98rem}
+.facts li{margin:4px 0}
+.facts a{color:#9fe8de}
+nav{background:#fff;border-bottom:1px solid #ddd8cc}
+nav ul{max-width:1000px;margin:0 auto;padding:10px 20px;list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px}
+main{padding:24px 20px 60px}
+section{margin-bottom:40px}
+h2{font-size:1.5rem;margin:0 0 12px;color:#14304d}
+p,li{max-width:760px}
+.frame{width:100%;aspect-ratio:1200/720;border:0;border-radius:10px;background:#6f6859;display:block;margin-bottom:16px}
+@media (max-width:759px){.frame{aspect-ratio:640/980}}
+.attr{padding-left:20px}
+.attr li{margin-bottom:10px}
+noscript p{background:#fff4d6;padding:10px 12px;border-radius:6px}
+
+.backbar{max-width:1000px;margin:0 auto;padding:20px 20px 0}.backbar a{font-weight:700;text-decoration:none}.backbar a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="backbar"><a href="../projects.html#make-12">← Back to Projects</a></div>
+<header><div class="in">
+<h1>DH 101 — Week 12 Make: Futures of AI &amp; Humanity</h1>
+<ul class="facts">
+<li><strong>Student Name:</strong> Jake Tempesta</li>
+<li><strong>Title:</strong> How We Used to Ask (Interactive Museum Slideshow, May 2070)</li>
+<li><strong>Tools Used:</strong> Claude (Anthropic) for concept, code, design, and drafting; HTML/CSS/JavaScript and SVG; headless Google Chrome (testing)</li>
+<li><strong>Artifact Link:</strong> <a href="#artifact">How We Used to Ask: Museum Slideshow, 2070</a></li>
+</ul>
+</div></header>
+<nav aria-label="Page sections"><ul>
+<li><a href="#artifact">The Artifact</a></li>
+<li><a href="#context">Context Statement (300 words)</a></li>
+<li><a href="#reflection">Critical Reflection (250 words)</a></li>
+<li><a href="#attribution">Attribution &amp; AI Use</a></li>
+</ul></nav>
+<main id="main">
+<section id="artifact">
+<h2>The Artifact</h2>
+<iframe class="frame" title="Interactive museum slideshow: How We Used to Ask" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;How We Used to Ask | Museum of Obsolete Interfaces, 2070&lt;/title&gt;
+&lt;style&gt;
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#6f6859;font-family:Inter,system-ui,-apple-system,&quot;Helvetica Neue&quot;,Arial,sans-serif;color:#1b2430;min-height:100%}
+body{display:flex;justify-content:center}
+#outer{overflow:hidden;position:relative}
+#stage{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#d9d3c6}
+#stage&gt;*{position:absolute}
+
+/* ---------- museum background ---------- */
+.wall{left:0;right:0;top:0;background:linear-gradient(#ece6da,#d6cfc0)}
+.wain{left:0;right:0;background:linear-gradient(#c7bfae,#b9b09d);border-top:6px solid #a89f8b}
+.floor{left:0;right:0;bottom:0;background:linear-gradient(#a99e8a,#7a705e)}
+.floorlines{left:0;right:0;bottom:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 2px,transparent 2px 130px),repeating-linear-gradient(0deg,rgba(0,0,0,.06) 0 2px,transparent 2px 56px)}
+.spot{border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,244,214,.75) 0%,rgba(255,244,214,0) 70%);pointer-events:none}
+.plaque{text-align:center;color:#3a352e;z-index:2}
+.plaque small{display:block;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#6b655a}
+.plaque b{display:block;font-size:19px;margin-top:3px}
+.plaque em{display:block;font-style:normal;font-size:12px;letter-spacing:2px;color:#6b655a;margin-top:3px;text-transform:uppercase}
+.frame{background:#f1ece0;border:9px solid #5b4630;box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.frame svg{width:100%;height:100%;display:block}
+.pedestal{background:linear-gradient(90deg,#8b8372,#a39a86,#8b8372);box-shadow:0 8px 12px rgba(0,0,0,.25)}
+.pedtop{background:#bfb7a4;border-radius:4px}
+.objlabel{font-size:10px;line-height:1.3;color:#3a352e;background:#f7f5ef;border:1px solid #3a352e;padding:5px 7px;text-align:center}
+
+/* ---------- monitor ---------- */
+.monitor{z-index:3}
+.bezel{position:absolute;left:0;top:0;right:0;background:#14171c;border-radius:16px;padding:14px;box-shadow:0 18px 30px rgba(0,0,0,.4),inset 0 0 0 2px #2c3139}
+.screen{position:relative;width:100%;height:100%;background:radial-gradient(circle at 30% 20%,#17324f,#0b1624 70%);border-radius:6px;overflow:hidden;color:#fff}
+.neck{position:absolute;left:50%;width:70px;margin-left:-35px;background:linear-gradient(90deg,#2a2d33,#464a52,#2a2d33)}
+.base{position:absolute;left:50%;width:280px;margin-left:-140px;height:26px;border-radius:50%;background:linear-gradient(#4b4f58,#23262c);box-shadow:0 10px 16px rgba(0,0,0,.35)}
+.glow{position:absolute;inset:-30px;border-radius:30px;background:radial-gradient(ellipse at center,rgba(79,209,197,.22),rgba(79,209,197,0) 65%);z-index:-1;pointer-events:none}
+
+.guidebar{position:absolute;left:18px;right:18px;top:10px;height:32px;display:flex;align-items:center;justify-content:space-between;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8fb6cf;z-index:4}
+.guidebar .who{display:flex;align-items:center;gap:8px}
+.mini{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7be8dc,#1fa392);position:relative;display:inline-block}
+.mini:before,.mini:after{content:&quot;&quot;;position:absolute;top:8px;width:4px;height:4px;border-radius:50%;background:#0b3a35}
+.mini:before{left:5px}.mini:after{right:5px}
+.talking .mini{animation:talk .5s ease-in-out infinite}
+@keyframes talk{50%{transform:scale(1.12)}}
+
+.idle{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:5;background:inherit;transition:opacity .6s}
+.idle .big{font-size:56px;font-weight:800;letter-spacing:4px;color:#4fd1c5}
+.idle .sm{margin-top:8px;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#8fb6cf;animation:pulse 1.3s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.idle.gone{opacity:0;pointer-events:none}
+
+.slide{position:absolute;left:24px;right:24px;top:48px;bottom:34px;display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:center;opacity:0;transform:translateX(34px);transition:opacity .45s,transform .45s;pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.slide h2{font-size:29px;line-height:1.12;margin-bottom:12px;color:#fff}
+.slide p{font-size:17px;line-height:1.5;color:#cfe3ee}
+.slide p b{color:#4fd1c5}
+.vis{position:relative;height:100%;min-height:0;display:flex;align-items:center;justify-content:center}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:7px;justify-content:center;z-index:4}
+.dots i{width:8px;height:8px;border-radius:50%;background:#2d4a63;transition:.3s}
+.dots i.on{background:#4fd1c5;transform:scale(1.25)}
+
+/* visuals */
+.bigguide{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8af0e4,#1fa392);position:relative;box-shadow:0 0 40px rgba(79,209,197,.5);animation:floaty 3s ease-in-out infinite}
+.bigguide:before,.bigguide:after{content:&quot;&quot;;position:absolute;top:44px;width:16px;height:20px;border-radius:50%;background:#0b3a35;animation:blink 4s infinite}
+.bigguide:before{left:30px}.bigguide:after{right:30px}
+.bigguide .smile{position:absolute;left:38px;top:74px;width:44px;height:20px;border-bottom:5px solid #0b3a35;border-radius:0 0 40px 40px}
+.badge{position:absolute;right:6px;bottom:6px;background:#4fd1c5;color:#06322d;font-weight:800;padding:6px 12px;border-radius:20px;font-size:16px;letter-spacing:2px}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.qs{position:relative;width:100%;height:100%}
+.qs span{position:absolute;color:#4fd1c5;font-weight:800;animation:rise 4s ease-in-out infinite;opacity:.9}
+@keyframes rise{0%{transform:translateY(20px);opacity:0}30%{opacity:1}100%{transform:translateY(-30px);opacity:0}}
+.sbar{background:#fff;border-radius:26px;height:46px;width:100%;display:flex;align-items:center;padding:0 20px;color:#202124;font-size:18px;box-shadow:0 4px 14px rgba(0,0,0,.35);white-space:nowrap;overflow:hidden}
+.caret{display:inline-block;width:2px;height:22px;background:#4285f4;margin-left:2px;animation:pulse 1s steps(2) infinite}
+.vcol{width:100%}
+.vcol .cap{margin-top:12px;font-size:13px;color:#8fb6cf;text-align:center}
+.links{width:100%;font-size:12px;line-height:1.25;background:#fff;border-radius:8px;padding:6px 10px;color:#1a0dab;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.links div{padding:3px 6px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:hl 6s infinite}
+@keyframes hl{0%,7%{background:#cfe0ff}9%,100%{background:transparent}}
+.links .back{color:#5f6368;font-size:11px;text-align:right;padding-top:4px}
+.night{width:100%;height:100%;max-height:220px}
+.cbubble{background:#4fd1c5;color:#06322d;font-weight:700;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:15px;margin-top:12px;opacity:0;transform:translateY(14px) scale(.9)}
+.cbubble.pop{animation:popin .5s .1s forwards}
+@keyframes popin{to{opacity:1;transform:none}}
+.chart{display:flex;gap:26px;align-items:flex-end;height:100%;width:100%;justify-content:center;padding-bottom:4px}
+.grp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pair{display:flex;gap:8px;align-items:flex-end;height:150px}
+.bf{width:42px;border-radius:6px 6px 0 0;transform:scaleY(0);transform-origin:bottom;transition:transform .9s .4s cubic-bezier(.2,.8,.2,1)}
+.slide.on .bf{transform:scaleY(1)}
+.bf.before{background:#7f93a8}.bf.after{background:#4fd1c5}
+.grp .lab{font-size:12px;color:#cfe3ee;text-align:center;line-height:1.2}
+.legend{position:absolute;right:0;top:0;font-size:11px;color:#8fb6cf}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 8px;vertical-align:middle}
+
+.slide.final{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px}
+.slide.final h2{margin-bottom:0;font-size:26px}
+.slide.final p{font-size:14px}
+.slide.final .sbar input{border:0;outline:0;background:transparent;font:18px Inter,system-ui,Arial,sans-serif;color:#202124;width:100%}
+.btnrow{display:flex;gap:10px}
+.btn{flex:1;font:700 14px Inter,system-ui,Arial,sans-serif;border:0;border-radius:10px;padding:9px 10px;cursor:pointer}
+.btn.old{background:#e8eef5;color:#14304d}
+.btn.comp{background:#4fd1c5;color:#06322d}
+.btn:hover{filter:brightness(1.07)}
+.out{flex:1;min-height:0;overflow-y:auto;background:rgba(255,255,255,.07);border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.4;color:#e6f2f7}
+.out .msg{color:#cfe3ee}
+.out .r{margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.out .r a{color:#9cc2ff;font-size:13px;display:inline;cursor:pointer}
+.out .r span{color:#6fcf97;font-size:11px;margin-left:8px}
+.out .note{margin-top:6px;background:#fff4d6;color:#5a4a1c;border-radius:6px;padding:6px 8px;font-size:12px}
+.out .ca{font-size:15px;color:#fff;line-height:1.45}
+.out .cnote{margin-top:8px;color:#8fb6cf;font-size:12px}
+
+/* ---------- kid ---------- */
+.kid{z-index:6;width:120px;height:200px}
+.kid svg{display:block;overflow:visible}
+.kid g{transform-box:view-box}
+.kid .legA,.kid .legB{transform-origin:60px 120px}
+.kid .armA,.kid .armB{transform-origin:61px 72px}
+@keyframes swingA{0%,100%{transform:rotate(-26deg)}50%{transform:rotate(26deg)}}
+@keyframes swingB{0%,100%{transform:rotate(26deg)}50%{transform:rotate(-26deg)}}
+@keyframes bob{50%{transform:translateY(-3px)}}
+@keyframes breathe{50%{transform:translateY(-1.5px)}}
+.kid.walking .legA{animation:swingA .7s ease-in-out infinite}
+.kid.walking .legB{animation:swingB .7s ease-in-out infinite}
+.kid.walking .armA{animation:swingB .7s ease-in-out infinite}
+.kid.walking .armB{animation:swingA .7s ease-in-out infinite}
+.kid.walking .body{animation:bob .35s ease-in-out infinite}
+.kid .head{transform-origin:60px 58px;transition:transform .7s}
+.kid.standing .head{transform:rotate(-12deg)}
+.kid.standing .body{animation:breathe 3s ease-in-out infinite}
+.kidbubble{position:absolute;left:-60px;top:-58px;width:max-content;max-width:190px;background:#fff;color:#1b2430;font-weight:700;font-size:15px;line-height:1.25;padding:9px 13px;border-radius:14px;box-shadow:0 4px 10px rgba(0,0,0,.25);opacity:0;transform:translateY(8px);transition:.3s;pointer-events:none}
+.kidbubble:after{content:&quot;&quot;;position:absolute;left:70px;bottom:-9px;border:9px solid transparent;border-top-color:#fff;border-bottom:0}
+.kidbubble.show{opacity:1;transform:none}
+
+/* ---------- controls ---------- */
+.controls{z-index:7;display:flex;gap:12px;align-items:center;justify-content:center}
+.controls button{font:700 17px Inter,system-ui,Arial,sans-serif;border:0;border-radius:26px;padding:12px 28px;background:#14171c;color:#fff;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.controls button:hover:not(:disabled){background:#2c3139}
+.controls button:disabled{opacity:.35;cursor:default}
+.controls button.go{background:#1fa392;animation:nudge 1.6s ease-in-out infinite}
+.controls button.small{font-size:12px;padding:8px 14px;background:#f7f5ef;color:#2b2824;border:1.5px solid #3a352e;box-shadow:none}
+@keyframes nudge{50%{transform:scale(1.07)}}
+
+/* ---------- LANDSCAPE layout ---------- */
+.land .wall{height:500px}.land .wain{top:400px;height:100px}.land .floor,.land .floorlines{height:220px}
+.land .plaque{left:300px;width:600px;top:14px}
+.land .frame.f1{left:40px;top:110px;width:150px;height:190px}
+.land .frame.f2{left:1010px;top:80px;width:140px;height:110px}
+.land .spot{left:230px;top:-100px;width:740px;height:420px}
+.land .monitor{left:260px;top:92px;width:680px;height:400px}
+.land .bezel{height:400px}
+.land .neck{top:396px;height:150px}
+.land .base{top:528px}
+.land .pedestal{left:1000px;top:420px;width:140px;height:220px}
+.land .pedtop{left:994px;top:410px;width:152px;height:14px}
+.land .penobj{left:1030px;top:352px;width:80px;height:60px}
+.land .objlabel{left:1000px;top:560px;width:140px}
+.land .kid{top:490px}
+.land .kidbubble{left:-70px}
+.land .controls{left:260px;top:654px;width:680px}
+.port .pedtop,.port .penobj,.port .objlabel,.port .pedestal,.port .frame,.port .spot{display:none}
+
+/* ---------- PORTRAIT layout ---------- */
+.port .wall{height:640px}.port .wain{top:540px;height:100px}.port .floor,.port .floorlines{height:340px}
+.port .plaque{left:20px;width:600px;top:14px}
+.port .monitor{left:20px;top:100px;width:600px;height:450px}
+.port .bezel{height:450px}
+.port .neck{top:446px;height:200px}
+.port .base{top:632px;width:240px;margin-left:-120px}
+.port .kid{top:660px}
+.port .kidbubble{left:-20px}
+.port .controls{left:20px;top:880px;width:600px;flex-wrap:wrap}
+.port .slide{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:10px;align-items:start}
+.port .slide h2{font-size:25px;margin-bottom:8px}
+.port .slide p{font-size:15.5px;line-height:1.42}
+.port .vis{min-height:0;height:100%}
+.port .bigguide{width:96px;height:96px}
+.port .bigguide:before,.port .bigguide:after{top:34px;width:13px;height:16px}
+.port .bigguide:before{left:24px}.port .bigguide:after{right:24px}
+.port .bigguide .smile{left:30px;top:58px;width:36px;height:16px}
+.port .slide.final{display:flex}
+.port .pair{height:110px}
+.port .bf{width:36px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div id=&quot;outer&quot;&gt;
+&lt;div id=&quot;stage&quot; class=&quot;land&quot;&gt;
+
+  &lt;div class=&quot;wall&quot;&gt;&lt;/div&gt;&lt;div class=&quot;wain&quot;&gt;&lt;/div&gt;&lt;div class=&quot;floor&quot;&gt;&lt;/div&gt;&lt;div class=&quot;floorlines&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;spot&quot;&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;plaque&quot;&gt;&lt;small&gt;Museum of Obsolete Interfaces&lt;/small&gt;&lt;b&gt;Gallery 3: How We Used to Ask&lt;/b&gt;&lt;em&gt;Chicago · 9 May 2070&lt;/em&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;frame f1&quot;&gt;&lt;svg viewBox=&quot;0 0 100 120&quot;&gt;&lt;rect width=&quot;100&quot; height=&quot;120&quot; fill=&quot;#efe6cf&quot;/&gt;&lt;circle cx=&quot;35&quot; cy=&quot;45&quot; r=&quot;22&quot; fill=&quot;#e4572e&quot;/&gt;&lt;rect x=&quot;48&quot; y=&quot;55&quot; width=&quot;40&quot; height=&quot;50&quot; fill=&quot;#2f6f8f&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;30&quot; r=&quot;10&quot; fill=&quot;#f2b134&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;
+  &lt;div class=&quot;frame f2&quot;&gt;&lt;svg viewBox=&quot;0 0 100 80&quot;&gt;&lt;rect width=&quot;100&quot; height=&quot;80&quot; fill=&quot;#e9efe9&quot;/&gt;&lt;path d=&quot;M0 60 Q25 20 50 50 T100 40 V80 H0Z&quot; fill=&quot;#4fa38f&quot;/&gt;&lt;circle cx=&quot;78&quot; cy=&quot;22&quot; r=&quot;9&quot; fill=&quot;#f2b134&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;pedestal&quot;&gt;&lt;/div&gt;&lt;div class=&quot;pedtop&quot;&gt;&lt;/div&gt;
+  &lt;svg class=&quot;penobj&quot; viewBox=&quot;0 0 80 60&quot;&gt;&lt;rect x=&quot;12&quot; y=&quot;4&quot; width=&quot;56&quot; height=&quot;38&quot; rx=&quot;4&quot; fill=&quot;#2a2d33&quot;/&gt;&lt;rect x=&quot;16&quot; y=&quot;8&quot; width=&quot;48&quot; height=&quot;30&quot; fill=&quot;#fff&quot;/&gt;&lt;rect x=&quot;22&quot; y=&quot;18&quot; width=&quot;36&quot; height=&quot;7&quot; rx=&quot;3.5&quot; fill=&quot;#e8eaed&quot; stroke=&quot;#c9cdd2&quot;/&gt;&lt;rect x=&quot;4&quot; y=&quot;42&quot; width=&quot;72&quot; height=&quot;6&quot; rx=&quot;3&quot; fill=&quot;#3a3d44&quot;/&gt;&lt;/svg&gt;
+  &lt;div class=&quot;objlabel&quot;&gt;Obj. 2058.114.3&lt;br&gt;Laptop with search bar&lt;/div&gt;
+
+  &lt;div class=&quot;monitor&quot; id=&quot;monitor&quot;&gt;
+    &lt;div class=&quot;glow&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;bezel&quot;&gt;&lt;div class=&quot;screen&quot; id=&quot;screen&quot; aria-live=&quot;polite&quot;&gt;
+      &lt;div class=&quot;guidebar&quot;&gt;&lt;div class=&quot;who&quot; id=&quot;who&quot;&gt;&lt;span class=&quot;mini&quot;&gt;&lt;/span&gt;Museum Guide&lt;/div&gt;&lt;div id=&quot;count&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+
+      &lt;div class=&quot;idle&quot; id=&quot;idle&quot;&gt;&lt;div class=&quot;big&quot;&gt;2070&lt;/div&gt;&lt;div class=&quot;sm&quot;&gt;Visitor detected...&lt;/div&gt;&lt;/div&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;Whoa. A giant TV!&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;Hi there, visitor!&lt;/h2&gt;&lt;p&gt;Welcome to Gallery 3. Want to see how people used to find answers? Press &lt;b&gt;Next&lt;/b&gt; to begin.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;&lt;div class=&quot;bigguide&quot;&gt;&lt;div class=&quot;smile&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;badge&quot;&gt;2070&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;Like me! I ask lots of questions.&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;People had questions too.&lt;/h2&gt;&lt;p&gt;Just like you! &lt;b&gt;Why is the sky blue?&lt;/b&gt; &lt;b&gt;What should I eat?&lt;/b&gt; But there was no Companion to ask.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;&lt;div class=&quot;qs&quot; id=&quot;qs&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;By hand? Every single letter?&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;They typed into a box.&lt;/h2&gt;&lt;p&gt;It was called a &lt;b&gt;search bar&lt;/b&gt;. People typed the whole question, one letter at a time.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;&lt;div class=&quot;vcol&quot;&gt;&lt;div class=&quot;sbar&quot;&gt;&lt;span id=&quot;typed3&quot;&gt;&lt;/span&gt;&lt;i class=&quot;caret&quot;&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class=&quot;cap&quot;&gt;Then they pressed Enter and waited.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;Ten?! Why not just one answer?&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;Then came ten blue links.&lt;/h2&gt;&lt;p&gt;The box did not answer. It gave a list. People picked one, read it, and sometimes had to &lt;b&gt;start over&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;&lt;div class=&quot;links&quot; id=&quot;links&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;That sounds kind of lonely.&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;They searched alone.&lt;/h2&gt;&lt;p&gt;Often late at night, with a glowing screen. Nobody else ever saw the question.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;
+          &lt;svg class=&quot;night&quot; viewBox=&quot;0 0 300 200&quot;&gt;&lt;rect width=&quot;300&quot; height=&quot;200&quot; rx=&quot;12&quot; fill=&quot;#0a1020&quot;/&gt;
+            &lt;circle cx=&quot;245&quot; cy=&quot;42&quot; r=&quot;20&quot; fill=&quot;#f4efd0&quot;/&gt;&lt;circle cx=&quot;254&quot; cy=&quot;36&quot; r=&quot;18&quot; fill=&quot;#0a1020&quot;/&gt;
+            &lt;circle cx=&quot;40&quot; cy=&quot;30&quot; r=&quot;2&quot; fill=&quot;#fff&quot;/&gt;&lt;circle cx=&quot;90&quot; cy=&quot;55&quot; r=&quot;1.6&quot; fill=&quot;#fff&quot;/&gt;&lt;circle cx=&quot;150&quot; cy=&quot;25&quot; r=&quot;2&quot; fill=&quot;#fff&quot;/&gt;&lt;circle cx=&quot;200&quot; cy=&quot;70&quot; r=&quot;1.5&quot; fill=&quot;#fff&quot;/&gt;&lt;circle cx=&quot;25&quot; cy=&quot;85&quot; r=&quot;1.5&quot; fill=&quot;#fff&quot;/&gt;
+            &lt;rect x=&quot;30&quot; y=&quot;150&quot; width=&quot;240&quot; height=&quot;12&quot; rx=&quot;3&quot; fill=&quot;#3a2f26&quot;/&gt;&lt;rect x=&quot;48&quot; y=&quot;162&quot; width=&quot;8&quot; height=&quot;34&quot; fill=&quot;#3a2f26&quot;/&gt;&lt;rect x=&quot;244&quot; y=&quot;162&quot; width=&quot;8&quot; height=&quot;34&quot; fill=&quot;#3a2f26&quot;/&gt;
+            &lt;ellipse cx=&quot;170&quot; cy=&quot;130&quot; rx=&quot;70&quot; ry=&quot;40&quot; fill=&quot;rgba(120,190,255,.25)&quot;/&gt;
+            &lt;rect x=&quot;130&quot; y=&quot;108&quot; width=&quot;80&quot; height=&quot;42&quot; rx=&quot;4&quot; fill=&quot;#cfe3ff&quot;/&gt;&lt;rect x=&quot;118&quot; y=&quot;150&quot; width=&quot;104&quot; height=&quot;6&quot; rx=&quot;3&quot; fill=&quot;#444b57&quot;/&gt;
+            &lt;circle cx=&quot;85&quot; cy=&quot;118&quot; r=&quot;14&quot; fill=&quot;#8a6d56&quot;/&gt;&lt;path d=&quot;M62 160 Q64 132 85 132 Q106 132 108 160Z&quot; fill=&quot;#46506a&quot;/&gt;
+          &lt;/svg&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;So it just... knew?&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;Then Companions arrived.&lt;/h2&gt;&lt;p&gt;Around 2034, they began answering &lt;b&gt;before&lt;/b&gt; the question was done. The box faded away. Nobody banned it. People just stopped opening it.&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot;&gt;&lt;div class=&quot;vcol&quot;&gt;&lt;div class=&quot;sbar&quot;&gt;&lt;span id=&quot;typed6&quot;&gt;&lt;/span&gt;&lt;i class=&quot;caret&quot;&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class=&quot;cbubble&quot; id=&quot;cb6&quot;&gt;Blue light scatters the most. Done!&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide&quot; data-kid=&quot;Hmm. That is a little weird.&quot;&gt;
+        &lt;div&gt;&lt;h2&gt;A big question.&lt;/h2&gt;&lt;p&gt;Researchers found people asked about &lt;b&gt;3 times fewer&lt;/b&gt; questions after that. But almost everyone felt &quot;better informed.&quot; What do you think?&lt;/p&gt;&lt;/div&gt;
+        &lt;div class=&quot;vis&quot; style=&quot;align-items:flex-end&quot;&gt;
+          &lt;div class=&quot;legend&quot;&gt;&lt;i style=&quot;background:#7f93a8&quot;&gt;&lt;/i&gt;Before&lt;i style=&quot;background:#4fd1c5&quot;&gt;&lt;/i&gt;After&lt;/div&gt;
+          &lt;div class=&quot;chart&quot;&gt;
+            &lt;div class=&quot;grp&quot;&gt;&lt;div class=&quot;pair&quot;&gt;&lt;div class=&quot;bf before&quot; style=&quot;height:100%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;bf after&quot; style=&quot;height:33%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;lab&quot;&gt;Questions&lt;br&gt;asked&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;grp&quot;&gt;&lt;div class=&quot;pair&quot;&gt;&lt;div class=&quot;bf before&quot; style=&quot;height:72%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;bf after&quot; style=&quot;height:94%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;lab&quot;&gt;Felt&lt;br&gt;informed&lt;/div&gt;&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;section class=&quot;slide final&quot; data-kid=&quot;Okay. I&#x27;ll try it!&quot;&gt;
+        &lt;h2&gt;Your turn!&lt;/h2&gt;
+        &lt;p&gt;Type any question. Then pick: the old way, or your Companion.&lt;/p&gt;
+        &lt;div class=&quot;sbar&quot;&gt;&lt;input id=&quot;qin&quot; type=&quot;text&quot; maxlength=&quot;60&quot; autocomplete=&quot;off&quot; autocapitalize=&quot;off&quot; spellcheck=&quot;false&quot; placeholder=&quot;Type a question...&quot; aria-label=&quot;Type a question&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;btnrow&quot;&gt;&lt;button class=&quot;btn old&quot; id=&quot;bOld&quot; type=&quot;button&quot;&gt;Search the old way&lt;/button&gt;&lt;button class=&quot;btn comp&quot; id=&quot;bComp&quot; type=&quot;button&quot;&gt;Ask my Companion&lt;/button&gt;&lt;/div&gt;
+        &lt;div class=&quot;out&quot; id=&quot;out&quot;&gt;&lt;div class=&quot;msg&quot;&gt;Results will show up here.&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;
+
+      &lt;div class=&quot;dots&quot; id=&quot;dots&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;neck&quot;&gt;&lt;/div&gt;&lt;div class=&quot;base&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;kid&quot; id=&quot;kid&quot;&gt;
+    &lt;div class=&quot;kidbubble&quot; id=&quot;kbubble&quot;&gt;&lt;/div&gt;
+    &lt;svg viewBox=&quot;0 0 120 200&quot; width=&quot;120&quot; height=&quot;200&quot; aria-label=&quot;A kid looking up at the monitor&quot;&gt;
+      &lt;ellipse cx=&quot;60&quot; cy=&quot;193&quot; rx=&quot;34&quot; ry=&quot;5&quot; fill=&quot;rgba(0,0,0,.22)&quot;/&gt;
+      &lt;g class=&quot;body&quot;&gt;
+        &lt;rect x=&quot;24&quot; y=&quot;66&quot; width=&quot;22&quot; height=&quot;46&quot; rx=&quot;8&quot; fill=&quot;#d9532b&quot;/&gt;
+        &lt;g class=&quot;legB&quot;&gt;&lt;rect x=&quot;56&quot; y=&quot;118&quot; width=&quot;13&quot; height=&quot;58&quot; rx=&quot;5&quot; fill=&quot;#22305a&quot;/&gt;&lt;rect x=&quot;56&quot; y=&quot;170&quot; width=&quot;26&quot; height=&quot;12&quot; rx=&quot;6&quot; fill=&quot;#ececec&quot;/&gt;&lt;/g&gt;
+        &lt;g class=&quot;armB&quot;&gt;&lt;rect x=&quot;56&quot; y=&quot;70&quot; width=&quot;10&quot; height=&quot;46&quot; rx=&quot;5&quot; fill=&quot;#d89a25&quot;/&gt;&lt;circle cx=&quot;61&quot; cy=&quot;117&quot; r=&quot;6&quot; fill=&quot;#b87c4b&quot;/&gt;&lt;/g&gt;
+        &lt;rect x=&quot;38&quot; y=&quot;60&quot; width=&quot;44&quot; height=&quot;64&quot; rx=&quot;14&quot; fill=&quot;#f2b134&quot;/&gt;
+        &lt;g class=&quot;legA&quot;&gt;&lt;rect x=&quot;52&quot; y=&quot;118&quot; width=&quot;13&quot; height=&quot;58&quot; rx=&quot;5&quot; fill=&quot;#2b3a67&quot;/&gt;&lt;rect x=&quot;52&quot; y=&quot;170&quot; width=&quot;26&quot; height=&quot;12&quot; rx=&quot;6&quot; fill=&quot;#fff&quot;/&gt;&lt;rect x=&quot;52&quot; y=&quot;177&quot; width=&quot;26&quot; height=&quot;5&quot; rx=&quot;2.5&quot; fill=&quot;#d9532b&quot;/&gt;&lt;/g&gt;
+        &lt;g class=&quot;armA&quot;&gt;&lt;rect x=&quot;56&quot; y=&quot;70&quot; width=&quot;10&quot; height=&quot;46&quot; rx=&quot;5&quot; fill=&quot;#f2b134&quot;/&gt;&lt;circle cx=&quot;61&quot; cy=&quot;117&quot; r=&quot;6&quot; fill=&quot;#c68b59&quot;/&gt;&lt;/g&gt;
+        &lt;g class=&quot;head&quot;&gt;
+          &lt;rect x=&quot;55&quot; y=&quot;52&quot; width=&quot;12&quot; height=&quot;12&quot; fill=&quot;#c68b59&quot;/&gt;
+          &lt;circle cx=&quot;60&quot; cy=&quot;34&quot; r=&quot;25&quot; fill=&quot;#2a1d14&quot;/&gt;
+          &lt;ellipse cx=&quot;68&quot; cy=&quot;41&quot; rx=&quot;19&quot; ry=&quot;21&quot; fill=&quot;#c68b59&quot;/&gt;
+          &lt;circle cx=&quot;56&quot; cy=&quot;42&quot; r=&quot;5&quot; fill=&quot;#b87c4b&quot;/&gt;
+          &lt;circle cx=&quot;76&quot; cy=&quot;40&quot; r=&quot;2.8&quot; fill=&quot;#1b1b1b&quot;/&gt;&lt;circle cx=&quot;77&quot; cy=&quot;39&quot; r=&quot;1&quot; fill=&quot;#fff&quot;/&gt;
+          &lt;path d=&quot;M72 50 q5 4 10 0&quot; stroke=&quot;#7a3f25&quot; stroke-width=&quot;2&quot; fill=&quot;none&quot; stroke-linecap=&quot;round&quot;/&gt;
+        &lt;/g&gt;
+      &lt;/g&gt;
+    &lt;/svg&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;controls&quot; id=&quot;controls&quot;&gt;
+    &lt;button id=&quot;bBack&quot; type=&quot;button&quot; disabled&gt;Back&lt;/button&gt;
+    &lt;button id=&quot;bNext&quot; type=&quot;button&quot; class=&quot;go&quot; disabled&gt;Next&lt;/button&gt;
+    &lt;button id=&quot;bSpeak&quot; type=&quot;button&quot; class=&quot;small&quot;&gt;Read aloud: off&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s);};
+  var stage=$(&#x27;#stage&#x27;),outer=$(&#x27;#outer&#x27;),kid=$(&#x27;#kid&#x27;),kb=$(&#x27;#kbubble&#x27;),idle=$(&#x27;#idle&#x27;),who=$(&#x27;#who&#x27;),count=$(&#x27;#count&#x27;);
+  var slides=[].slice.call(document.querySelectorAll(&#x27;.slide&#x27;)),dotsEl=$(&#x27;#dots&#x27;);
+  var bBack=$(&#x27;#bBack&#x27;),bNext=$(&#x27;#bNext&#x27;),bSpeak=$(&#x27;#bSpeak&#x27;);
+  var cur=-1,started=false,arrived=false,port=false,speakOn=false,timers=[],t0=0;
+
+  slides.forEach(function(){var d=document.createElement(&#x27;i&#x27;);dotsEl.appendChild(d);});
+
+  /* ---------- layout / scale ---------- */
+  function kidEnd(){return port?40:112;}
+  function layout(){
+    port=window.innerWidth&lt;760;
+    var W=port?640:1200,H=port?980:720;
+    stage.className=port?&#x27;port&#x27;:&#x27;land&#x27;;
+    stage.style.width=W+&#x27;px&#x27;;stage.style.height=H+&#x27;px&#x27;;
+    var s=Math.min(window.innerWidth/W,window.innerHeight/H,1.35);
+    if(port)s=Math.min(window.innerWidth/W,1);
+    stage.style.transform=&#x27;scale(&#x27;+s+&#x27;)&#x27;;
+    outer.style.width=(W*s)+&#x27;px&#x27;;outer.style.height=(H*s)+&#x27;px&#x27;;
+    if(arrived){kid.style.transition=&#x27;none&#x27;;kid.style.left=kidEnd()+&#x27;px&#x27;;}
+  }
+  window.addEventListener(&#x27;resize&#x27;,layout);
+
+  /* ---------- helpers ---------- */
+  function later(fn,ms){var t=setTimeout(fn,ms);timers.push(t);return t;}
+  function clearTimers(){timers.forEach(clearTimeout);timers=[];}
+  function typeInto(el,text,speed,cb){
+    el.textContent=&#x27;&#x27;;var i=0;
+    (function step(){
+      if(i&lt;=text.length){el.textContent=text.slice(0,i++);later(step,speed);}
+      else if(cb)cb();
+    })();
+  }
+
+  /* ---------- static visual content ---------- */
+  var qs=$(&#x27;#qs&#x27;);
+  [[&#x27;?&#x27;,8,70,46,0],[&#x27;?&#x27;,48,20,30,.6],[&#x27;?&#x27;,70,60,38,1.2],[&#x27;?&#x27;,25,45,24,1.8],[&#x27;?&#x27;,82,10,28,2.4],[&#x27;?&#x27;,58,78,26,.3]].forEach(function(a){
+    var s=document.createElement(&#x27;span&#x27;);s.textContent=a[0];
+    s.style.left=a[1]+&#x27;%&#x27;;s.style.top=a[2]+&#x27;%&#x27;;s.style.fontSize=a[3]+&#x27;px&#x27;;s.style.animationDelay=a[4]+&#x27;s&#x27;;qs.appendChild(s);
+  });
+  var linkTitles=[&#x27;Why is the sky blue? Read this first&#x27;,&#x27;Top 10 reasons the sky is blue&#x27;,&#x27;Forum thread: sky color, 14 replies&#x27;,&#x27;Experts (and your uncle) weigh in&#x27;,&#x27;People also ask: why is the sky blue (again)&#x27;,&#x27;Sky (Encyclopedia)&#x27;,&#x27;Buy sky-themed products&#x27;,&#x27;Video: 11 minutes (skip to 9:42)&#x27;,&#x27;I stared at the sky for 30 days&#x27;,&#x27;Next page &gt;&#x27;];
+  var links=$(&#x27;#links&#x27;);
+  linkTitles.forEach(function(t,i){var d=document.createElement(&#x27;div&#x27;);d.textContent=t;d.style.animationDelay=(i*0.6)+&#x27;s&#x27;;links.appendChild(d);});
+  var bk=document.createElement(&#x27;div&#x27;);bk.className=&#x27;back&#x27;;bk.textContent=&#x27;...then back to the list. Again.&#x27;;links.appendChild(bk);
+
+  /* ---------- slide enter effects ---------- */
+  function onEnter(n){
+    clearTimers();
+    if(n===2){
+      var el=$(&#x27;#typed3&#x27;),q=&#x27;why is the sky blue&#x27;;
+      (function loop(){typeInto(el,q,95,function(){later(function(){loop();},1600);});})();
+    }
+    if(n===5){
+      var cb=$(&#x27;#cb6&#x27;);cb.classList.remove(&#x27;pop&#x27;);
+      typeInto($(&#x27;#typed6&#x27;),&#x27;why is the sk&#x27;,110,function(){later(function(){void cb.offsetWidth;cb.classList.add(&#x27;pop&#x27;);},150);});
+    }
+    if(n===7){setTimeout(function(){var i=$(&#x27;#qin&#x27;);if(i&amp;&amp;window.innerWidth&gt;=760)i.focus();},600);}
+  }
+
+  /* ---------- navigation ---------- */
+  function say(n){
+    if(!speakOn||!window.speechSynthesis)return;
+    try{
+      window.speechSynthesis.cancel();
+      var s=slides[n],text=$(&#x27;h2&#x27;,s).textContent+&#x27;. &#x27;+$(&#x27;p&#x27;,s).textContent;
+      var u=new SpeechSynthesisUtterance(text);u.rate=.95;u.pitch=1.15;window.speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  function showKid(text){
+    kb.textContent=text;kb.classList.remove(&#x27;show&#x27;);
+    setTimeout(function(){kb.classList.add(&#x27;show&#x27;);},250);
+    setTimeout(function(){kb.classList.remove(&#x27;show&#x27;);},4800);
+  }
+  function go(n){
+    if(!started||n&lt;0||n&gt;=slides.length)return;
+    cur=n;
+    slides.forEach(function(s,i){s.classList.toggle(&#x27;on&#x27;,i===n);});
+    [].forEach.call(dotsEl.children,function(d,i){d.classList.toggle(&#x27;on&#x27;,i===n);});
+    count.textContent=(n+1)+&#x27; / &#x27;+slides.length;
+    bBack.disabled=(n===0);
+    bNext.disabled=false;
+    bNext.textContent=(n===slides.length-1)?&#x27;Start over&#x27;:&#x27;Next&#x27;;
+    bNext.classList.toggle(&#x27;go&#x27;,n===0);
+    who.classList.add(&#x27;talking&#x27;);
+    later(function(){who.classList.remove(&#x27;talking&#x27;);},2200);
+    showKid(slides[n].getAttribute(&#x27;data-kid&#x27;));
+    onEnter(n);
+    say(n);
+  }
+  bNext.addEventListener(&#x27;click&#x27;,function(){ if(cur===slides.length-1){go(0);} else go(cur+1); });
+  bBack.addEventListener(&#x27;click&#x27;,function(){go(cur-1);});
+  bSpeak.addEventListener(&#x27;click&#x27;,function(){
+    speakOn=!speakOn;bSpeak.textContent=&#x27;Read aloud: &#x27;+(speakOn?&#x27;on&#x27;:&#x27;off&#x27;);
+    if(speakOn&amp;&amp;cur&gt;=0)say(cur);
+    else try{window.speechSynthesis&amp;&amp;window.speechSynthesis.cancel();}catch(e){}
+  });
+  document.addEventListener(&#x27;keydown&#x27;,function(e){
+    var tag=(e.target&amp;&amp;e.target.tagName)||&#x27;&#x27;;
+    if(tag===&#x27;INPUT&#x27;||tag===&#x27;TEXTAREA&#x27;)return;
+    if(e.key===&#x27;ArrowRight&#x27;&amp;&amp;cur&lt;slides.length-1)go(cur+1);
+    if(e.key===&#x27;ArrowLeft&#x27;)go(cur-1);
+  });
+
+  /* ---------- final slide: try it ---------- */
+  var qin=$(&#x27;#qin&#x27;),out=$(&#x27;#out&#x27;);
+  qin.addEventListener(&#x27;input&#x27;,function(){if(!t0)t0=Date.now();});
+  qin.addEventListener(&#x27;keydown&#x27;,function(e){if(e.key===&#x27;Enter&#x27;){e.preventDefault();oldWay();}});
+  $(&#x27;#bOld&#x27;).addEventListener(&#x27;click&#x27;,oldWay);
+  $(&#x27;#bComp&#x27;).addEventListener(&#x27;click&#x27;,compWay);
+
+  function companionAnswer(t){
+    var s=t.toLowerCase();
+    if(/sky|blue/.test(s))return &quot;Sunlight bounces off the air, and blue bounces the most. That&#x27;s why! You don&#x27;t need to look it up anywhere else.&quot;;
+    if(/weather|rain|cold|hot|umbrella/.test(s))return &quot;Rain at 3 p.m. Your blue jacket is by the door. I already reminded you.&quot;;
+    if(/pizza|food|eat|hungry|dinner|lunch/.test(s))return &quot;Bellini&#x27;s, 6 minutes away. I held a table. You would have picked it anyway.&quot;;
+    if(/normal|sleep|tired|health|sick|pain/.test(s))return &quot;Yes, that&#x27;s normal for you. I&#x27;ve been keeping an eye on it. There&#x27;s no need to read more.&quot;;
+    if(/text|message|friend|date/.test(s))return &quot;Wait an hour. I wrote a reply in your voice. You&#x27;ll feel like you wrote it.&quot;;
+    return &quot;Short answer: yes. You don&#x27;t need the long answer. I&#x27;ll tell you what you need to know, when you need it.&quot;;
+  }
+  function oldWay(){
+    var t=qin.value.trim();
+    if(!t){out.innerHTML=&#x27;&lt;div class=&quot;msg&quot;&gt;Type a question first, like people did. Then press Enter.&lt;/div&gt;&#x27;;qin.focus();return;}
+    var secs=Math.max(2,Math.round((Date.now()-(t0||Date.now()))/1000)+4);
+    out.innerHTML=&#x27;&lt;div class=&quot;msg&quot;&gt;Searching...&lt;/div&gt;&#x27;;
+    clearTimeout(oldWay.t);
+    oldWay.t=setTimeout(function(){
+      out.innerHTML=&#x27;&#x27;;
+      var st=document.createElement(&#x27;div&#x27;);st.className=&#x27;msg&#x27;;st.textContent=&#x27;About 4,310,000 results (0.41 seconds). Pick one! (Showing 3.)&#x27;;out.appendChild(st);
+      [t+&#x27;? Read this first&#x27;,&#x27;Top 10 answers to &quot;&#x27;+t+&#x27;&quot;&#x27;,&#x27;Forum thread: &quot;&#x27;+t+&#x27;&quot;, 14 replies&#x27;].forEach(function(x,i){
+        var d=document.createElement(&#x27;div&#x27;);d.className=&#x27;r&#x27;;
+        var a=document.createElement(&#x27;a&#x27;);a.textContent=x;
+        a.addEventListener(&#x27;click&#x27;,function(){note.textContent=&#x27;This link goes nowhere. It is a replica! Many people had to go back and try again.&#x27;;});
+        var sp=document.createElement(&#x27;span&#x27;);sp.textContent=[&#x27;answers.example.test&#x27;,&#x27;listicle.example.test&#x27;,&#x27;oldforum.example.test&#x27;,&#x27;opinions.example.test&#x27;,&#x27;related.example.test&#x27;][i];
+        d.appendChild(a);d.appendChild(sp);out.appendChild(d);
+      });
+      var note=document.createElement(&#x27;div&#x27;);note.className=&#x27;note&#x27;;
+      note.textContent=&#x27;About &#x27;+secs+&#x27; seconds, plus reading and choosing. But you had to think about what you were asking.&#x27;;
+      out.appendChild(note);out.scrollTop=0;
+    },1000);
+  }
+  function compWay(){
+    var t=qin.value.trim();
+    var a=t?companionAnswer(t):&quot;You were about to ask why the sky is blue, weren&#x27;t you? Sunlight bounces off the air, and blue bounces the most. You&#x27;re welcome!&quot;;
+    out.innerHTML=&#x27;&#x27;;
+    var d=document.createElement(&#x27;div&#x27;);d.className=&#x27;ca&#x27;;out.appendChild(d);
+    typeInto(d,a,16,function(){
+      var n=document.createElement(&#x27;div&#x27;);n.className=&#x27;cnote&#x27;;
+      n.textContent=t?&#x27;Answered in 0.2 seconds. No links, no choosing.&#x27;:&#x27;Answered in 0.2 seconds. You did not even have to ask. Who decided what you would wonder about?&#x27;;
+      out.appendChild(n);
+    });
+  }
+
+  /* ---------- walk-in ---------- */
+  function arrive(){
+    arrived=true;
+    kid.classList.remove(&#x27;walking&#x27;);kid.classList.add(&#x27;standing&#x27;);
+    started=true;
+    idle.classList.add(&#x27;gone&#x27;);
+    go(0);
+  }
+  function walk(){
+    layout();
+    var reduce=window.matchMedia&amp;&amp;window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches;
+    if(reduce){kid.style.left=kidEnd()+&#x27;px&#x27;;arrive();return;}
+    kid.style.transition=&#x27;none&#x27;;kid.style.left=&#x27;-200px&#x27;;
+    void kid.offsetWidth;
+    kid.classList.add(&#x27;walking&#x27;);
+    kid.style.transition=&#x27;left 3.8s linear&#x27;;
+    kid.style.left=kidEnd()+&#x27;px&#x27;;
+    setTimeout(arrive,3900);
+  }
+  layout();
+  walk();
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+<noscript><p>This page needs JavaScript to run the interactive slideshow.</p></noscript>
+<p>The artifact is an interactive slideshow set in a museum in May 2070. A kid walks up to a giant monitor, and a friendly Museum Guide speaks to him through eight slides about what searching used to be like. The slides show people typing into a search bar, getting ten blue links, and searching alone at night, then the arrival of AI Companions that answer before you finish asking. A chart shows people asked about three times fewer questions but felt more informed. On the last slide, the kid can type a question and choose to search the old way or ask his Companion.</p>
+</section>
+<section id="context">
+<h2>Context Statement (300 words)</h2>
+<p>The artifact is an interactive museum slideshow set in May 2070. A kid walks up to a giant monitor in Gallery 3 of the Museum. A Museum Guide on the screen talks to him through eight slides about what searching used to be like: typing a question into a box, getting ten blue links, and searching alone at night. On the last slide, he can try it himself, either the old way or by asking his Companion.</p>
+<p>In this future, AI Companions become common in the 2030s. They live in phones, glasses, and homes, and they learn each person&#x27;s routines. Around 2034, they start answering questions before people finish asking them. Nobody bans the search bar. People just stop opening it, the way phone books faded away. Within years, schools stop teaching how to search. By 2070, it is museum material, and kids find it hard to understand.</p>
+<p>The present trends are real. Search is moving from lists of links to AI answers at the top of the page. Assistants are being built to be proactive, suggesting things before we ask. Many people already ask a chatbot instead of searching. Each step feels helpful on its own. I followed that line forward about forty-four years.</p>
+<p>The slideshow assumes AI knows what we want better than we can say it, and that this feels normal and comfortable. The guide is cheerful and the kid is curious, so the loss is easy to miss. The slide where researchers find people asked three times fewer questions but felt more informed is meant to be the unsettling part. On the last slide, the old way is slow but makes you think, and the Companion is instant but decides what you wonder about. I wanted visitors to feel both options.</p>
+</section>
+<section id="reflection">
+<h2>Critical Reflection (250 words)</h2>
+<p>This future is half desirable. Getting answers instantly is great, and I would not give up the time it saves. But a world where nobody types a question first has lost something. Asking is how you notice what you don&#x27;t know, and wrong turns in a search often lead to good finds. The kid in my slideshow finds the old way strange, because he has never had to wonder on purpose.</p>
+<p>Is it avoidable? Mostly yes, because it comes down to design choices. Companies decide whether an AI waits for a question or predicts one. Right now there is a lot of money in predicting, since a system that guesses your next need keeps you using it. So I&#x27;d call this future likely, not inevitable. Nothing about it is fixed yet.</p>
+<p>What it reveals about the present is that we treat convenience as the same thing as progress. Every step toward less effort feels good on its own. The slideshow shows what we might hand over without ever deciding to: our curiosity, and the power to choose what we wonder about. It is easy to miss because it feels like a gift.</p>
+<p>To avoid it, designers should keep asking as a real option, so people can choose to look something up on their own. Products could let users turn prediction off. Schools could teach question-asking as a skill, not just answer-finding. And companies should be honest about what an AI is optimizing for. AI can still be a great tool.</p>
+</section>
+<section id="attribution">
+<h2>Attribution &amp; AI Use</h2>
+<ul class="attr">
+<li><strong>AI Tool Used:</strong> Claude (Anthropic)</li>
+<li><strong>Prompt (summary):</strong> I shared the Make 12 assignment and asked Claude to build a speculative artifact. The first version was a job posting, then I asked for something more creative. I picked the museum placard about the old search bar from a list of four ideas. I then asked to make it interactive so a visitor could type in the search bar. Last, I asked for an easier-to-follow slideshow set in a museum, where a kid walks up to a monitor in 2070 and the slides explain what searching used to be like. The last slide lets him try a search.</li>
+<li><strong>What the AI Generated:</strong> All of the code and visuals for the slideshow page</li>
+<li><strong>What I Changed or Remixed:</strong> I chose the Search Bar concept, asked for it to be interactive, and set the direction for the final version: a museum setting, a kid walking up to the monitor, the year 2070, a slideshow that speaks to the kid, and a final slide where he can try a search. I reviewed each version.</li>
+<li><strong>Image Sources:</strong> None. Everything was drawn with code (HTML, CSS, and SVG). No stock photos, logos, or real people. The museum, the Companions, the research finding, and all dates and numbers are made up.</li>
+<li><strong>Design Templates:</strong> None. The layout is original. Fonts are Inter where installed, with standard system fonts as backup. The optional Read aloud button uses the browser&#x27;s built-in speech voice.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
