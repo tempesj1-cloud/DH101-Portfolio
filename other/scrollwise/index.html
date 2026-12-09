@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Scrollwise — Jake Tempesta | Portfolio</title>
+  <meta name="description" content="Scrollwise, a personal project by Jake Tempesta: a scroll-style feed of short news, history, sports, and general-knowledge posts.">
+  <style>
+    :root { --bar-bg: #14121e; --bar-ink: #f1eff8; --bar-muted: #a9a5bb; --bar-accent: #8b7bff; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bar-bg); }
+    body { display: flex; flex-direction: column; height: 100dvh; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px;
+      padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
+      padding-top: calc(10px + env(safe-area-inset-top, 0px));
+      background: var(--bar-bg); color: var(--bar-ink); font-size: 14px;
+    }
+    .bar a { color: var(--bar-ink); font-weight: 700; text-decoration: none; }
+    .bar a:hover { text-decoration: underline; }
+    .bar a:focus-visible { outline: 2px solid var(--bar-accent); outline-offset: 3px; border-radius: 4px; }
+    .bar .note { color: var(--bar-muted); font-size: 13px; }
+    iframe { flex: 1; width: 100%; border: 0; display: block; background: #fff; }
+  </style>
+</head>
+<body>
+  <nav class="bar" aria-label="Portfolio">
+    <a href="../../projects.html#other-projects">← Back to Projects</a>
+    <span class="note">Scrollwise · news as of Dec 8, 2026</span>
+  </nav>
+  <iframe id="app" title="Scrollwise" src="app.html"></iframe>
+</body>
+</html>
