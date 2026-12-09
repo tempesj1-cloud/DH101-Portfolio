@@ -38,18 +38,21 @@
 
   if (!reduceMotion && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('js-reveal');
+    // Reveal items just before they scroll into view. Only items that appear
+    // together get a short stagger, so long lists never wait on their position.
     const observer = new IntersectionObserver((entries) => {
+      let batch = 0;
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
+          entry.target.style.setProperty('--delay', `${Math.min(batch, 3) * 40}ms`);
+          batch += 1;
           entry.target.classList.add('is-visible');
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px 15% 0px' });
 
     revealTargets.forEach((el) => {
-      const siblings = Array.from(el.parentElement.children).filter((c) => c.matches(el.tagName));
-      el.style.setProperty('--delay', `${Math.min(siblings.indexOf(el), 5) * 90}ms`);
       el.classList.add('reveal');
       observer.observe(el);
     });

@@ -438,14 +438,42 @@
           </li>
 
           <!-- Make 13 -->
-          <li class="timeline-item">
+          <li class="timeline-item completed has-preview" id="make-13">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
               <div>
-                <div class="timeline-title">Final Capstone Project</div>
-                <p class="timeline-desc">Semester assignment 13 — culminating capstone portfolio make.</p>
+                <div class="timeline-title">
+                  <a href="index.html" style="color: var(--accent); font-weight: 700;">
+                    Final Capstone: This Portfolio Website
+                  </a>
+                </div>
+                <p class="timeline-desc">
+                  The capstone is the site you're on right now. It started as Make 1 in Week 1 and grew all semester into one home for all 13 makes, my reflections, my AI &amp; Ethics principles, and my Sustainability &amp; Ethics research.
+                </p>
               </div>
-              <span class="timeline-status upcoming">Upcoming</span>
+              <div class="timeline-side">
+                <span class="timeline-status">✓ Completed</span>
+                <button class="timeline-toggle" type="button" aria-expanded="false" aria-controls="preview-13">Preview <span class="chev" aria-hidden="true">▾</span></button>
+              </div>
+            </div>
+            <div class="timeline-preview" id="preview-13">
+              <div class="timeline-preview-inner">
+                <div class="timeline-preview-card">
+                  <div style="display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 8px; background: linear-gradient(135deg, rgba(91, 61, 245, 0.2), rgba(16, 185, 129, 0.2)); text-align: center; padding: 12px;">
+                    <div>
+                      <div style="font-size: 3rem;" aria-hidden="true">📍</div>
+                      <div style="font-family: var(--font-heading); font-weight: 800; font-size: 1.2rem;">You are here</div>
+                    </div>
+                  </div>
+                  <div>
+                    <p>14 weeks, 13 makes, and 6 main pages: Home, Projects, About, AI &amp; Ethics, Sustainability, and Reflections. Every make opens inside the site with a way back, and the whole thing works in light and dark mode.</p>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                      <a href="index.html" class="btn btn-primary">Back to the start →</a>
+                      <a href="reflections.html" class="btn btn-secondary">Read my reflections</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </li>
         </ol>
