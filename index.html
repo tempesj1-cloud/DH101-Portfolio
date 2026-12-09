@@ -46,7 +46,7 @@
           <li>Completed all 13 semester makes exploring identity, AI collaboration, and digital tools</li>
         </ul>
         <div class="hero-cta-row">
-          <a href="#featured-projects" class="btn btn-primary">View my work ↓</a>
+          <a href="#lessons" class="btn btn-primary">What I learned ↓</a>
           <a href="projects.html" class="btn btn-secondary">All 13 Makes →</a>
         </div>
         <div class="stat-row" aria-label="Semester progress">
@@ -89,298 +89,115 @@
       </div>
     </section>
 
-    <!-- Featured Projects Section -->
-    <section class="section" id="featured-projects">
+    <!-- What I Learned -->
+    <section class="section" id="lessons">
       <div class="container">
         <div class="section-header">
-          <h2>Featured Projects</h2>
-          <p>All 13 makes from the semester, ending with the capstone: this website.</p>
+          <h2>What I Learned</h2>
+          <p>Thirteen makes, four big lessons. Each one links to the full reflection.</p>
         </div>
 
+        <div class="lesson-grid">
+          <a class="info-card lesson-card" href="reflections.html#reflection-make-02">
+            <span class="lesson-num" aria-hidden="true">01</span>
+            <blockquote>AI produces consensus, not identity.</blockquote>
+            <span class="lesson-src">From Make 2 · How AI Pictures Me →</span>
+          </a>
+          <a class="info-card lesson-card" href="reflections.html#reflection-make-08">
+            <span class="lesson-num" aria-hidden="true">02</span>
+            <blockquote>Infinite output isn't infinite surprise.</blockquote>
+            <span class="lesson-src">From Make 8 · Coach Speak Bot →</span>
+          </a>
+          <a class="info-card lesson-card" href="reflections.html#reflection-make-09">
+            <span class="lesson-num" aria-hidden="true">03</span>
+            <blockquote>The danger is giving up your own read one small, reasonable choice at a time.</blockquote>
+            <span class="lesson-src">From Make 9 · Film Don't Lie →</span>
+          </a>
+          <a class="info-card lesson-card" href="reflections.html#reflection-make-10">
+            <span class="lesson-num" aria-hidden="true">04</span>
+            <blockquote>In AI, the chatbot is the highlight, and these workers are the reps.</blockquote>
+            <span class="lesson-src">From Make 10 · Who Taught the Machine? →</span>
+          </a>
+        </div>
+
+        <a class="lesson-final" href="reflections.html#reflection-14">
+          <span class="lesson-final-label">My final take</span>
+          <span class="lesson-final-quote">"AI can run the reps. Being human is knowing which reps matter and why."</span>
+          <span class="lesson-src">Read my final reflection →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Live Coach Speak Bot -->
+    <section class="section" id="try-the-bot">
+      <div class="container">
+        <div class="section-header">
+          <h2>Try It: Coach Speak Bot</h2>
+          <p>One of my makes, live on this page. Press the button and get yelled at like it's film day.</p>
+        </div>
+
+        <div class="bot-box">
+          <div class="bot-board" aria-live="polite" aria-atomic="true">
+            <p class="bot-yell" id="bot-yell">"Stop the tape. Your get-off was a full business day late. You look like a lawn chair in a windstorm. Fix it."</p>
+            <p class="bot-count" id="bot-count">Press Next yell for a new one</p>
+          </div>
+          <div class="bot-controls">
+            <button type="button" class="btn btn-primary" id="bot-go">📣 Next yell</button>
+            <a href="makes/make8.html" class="bot-more">See how I built it →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond DH 101 -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <div class="section-header">
+          <h2>Beyond DH 101</h2>
+          <p>Things I built on my own, outside the class.</p>
+        </div>
         <div class="project-cards">
-          <!-- Make 1 -->
           <article class="project-card">
-            <div class="project-card-media">
-              <img src="images/make1-site.jpg" alt="Screenshot of this portfolio homepage" loading="lazy">
+            <div class="project-card-media" style="display: grid; place-items: center; background: #1C6A46; padding: 14px;">
+              <div style="border: 3px solid #fff; border-radius: 10px; padding: 14px 22px; color: #fff; text-align: left; font-family: 'Overpass', 'Helvetica Neue', Arial, sans-serif;">
+                <div style="font-weight: 800; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;">States visited</div>
+                <div style="font-weight: 900; font-size: 2.6rem; line-height: 1;">50 <span style="font-size: 1rem; font-weight: 600; opacity: 0.85;">to go</span></div>
+              </div>
             </div>
             <div class="project-card-body">
               <div class="badge-row">
-                <span class="badge">Week 01</span>
-                <span class="badge">Make 1</span>
-                <span class="badge badge-success">✓ Completed</span>
+                <span class="badge">Personal Project</span>
+                <span class="badge">Web App</span>
               </div>
-              <h3>Building My Portfolio Website</h3>
+              <h3>Fifty-State Tracker: A Map App for Every State I've Been To</h3>
               <p>
-                Established the portfolio web space using modern semantic HTML5, CSS design systems, Git version control, and GitHub Desktop workflows.
+                A clickable US map where you mark each state as visited, lived in, or on your wish list, and add the year and a note. Region boards track progress, the design borrows highway-sign colors, and it installs on a phone and works offline.
               </p>
-              <a href="projects.html#make-01" class="project-card-footer">
-                <span>View project write-up</span>
+              <a href="other/fifty-state-tracker/index.html" class="project-card-footer">
+                <span>Open the tracker</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
           </article>
-
-          <!-- Make 2: Selfie -->
           <article class="project-card">
-            <div class="project-card-dual-media">
-              <img src="images/make2-photo1.jpg" alt="Jake on mountain hiking trail" loading="lazy">
-              <img src="images/make2-photo2.jpg" alt="Jake portrait in pine forest" loading="lazy">
+            <div class="project-card-media" style="display: grid; place-items: center; background: linear-gradient(135deg, #0f172a, #1e3a5f); padding: 16px;">
+              <div style="color: #fff; text-align: left; font-family: var(--font-heading);">
+                <div style="font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75;">S&amp;P 500 · this year</div>
+                <div style="font-weight: 800; font-size: 2.4rem; line-height: 1.1; color: #4ade80;">▲ +10.7%</div>
+                <div style="font-size: 0.85rem; opacity: 0.8;">9th-largest rise of the last 21 years</div>
+              </div>
             </div>
             <div class="project-card-body">
               <div class="badge-row">
-                <span class="badge">Week 03</span>
-                <span class="badge">Make 2</span>
-                <span class="badge badge-success">✓ Completed</span>
+                <span class="badge">Personal Project</span>
+                <span class="badge">Markets Dashboard</span>
               </div>
-              <h3>How AI Pictures Me: An AI-Edited Photo vs. an AI-Made Portrait</h3>
+              <h3>Market Why: How This Year's Markets Compare to the Last 20</h3>
               <p>
-                A critical comparison between an AI-edited photograph ("High Alpine Vista") and a 100% synthetic, keyword-generated portrait ("Scenic Valley Portrait"), exploring how AI constructs identity from the algorithmic average of the internet.
+                A dashboard that shows how the S&amp;P 500, Dow, Nasdaq, Treasury yields, oil, gold, the dollar, and Bitcoin are doing this year, quarter, month, and week, ranks each move against the past 20 years, and shows what usually happened next.
               </p>
-              <a href="makes/selfie.html" class="project-card-footer">
-                <span>View photo gallery</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 3: AI Day in DH! -->
-          <article class="project-card">
-            <div class="project-card-media">
-              <img src="images/make3-comic.png" alt="AI Day in DH comic preview" loading="lazy">
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 04</span>
-                <span class="badge">Make 3</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>AI Day in DH: A Comic About Working With AI</h3>
-              <p>
-                A 6-panel comic starring Jake, Fran, and Botty the AI reflecting on human-AI collaboration and why authentic authorship belongs to humans.
-              </p>
-              <a href="makes/make3.html" class="project-card-footer">
-                <span>Read the comic</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 4: GIF & Remix Culture -->
-          <article class="project-card">
-            <div class="project-card-media" style="display: flex; align-items: center; justify-content: center; background: #000; overflow: hidden;">
-              <img src="images/week05_football.gif" alt="One more rep football GIF animation" loading="lazy" style="height: 100%; width: 100%; object-fit: cover;">
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 05</span>
-                <span class="badge">Make 4</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>One More Rep: A Looping Football GIF</h3>
-              <p>
-                An animated looping football GIF ("One More Rep") exploring athletic focus, repetition, and the technical mechanics of looping digital movement.
-              </p>
-              <a href="makes/make4.html" class="project-card-footer">
-                <span>View project &amp; GIF</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 5: Text & Distant Reading -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(147, 51, 234, 0.15), rgba(37, 99, 235, 0.15)); font-size: 3rem;">
-              <span>📊</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 06</span>
-                <span class="badge">Make 5</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Reading Poe With Data: A Voyant Tools Analysis</h3>
-              <p>
-                Interactive Voyant Tools collocates and link networks analyzing dialogue patterns in Edgar Allan Poe's <em>The Cask of Amontillado</em>.
-              </p>
-              <a href="makes/make5.html" class="project-card-footer">
-                <span>Explore text analysis</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 6: Mapping AI Worlds -->
-          <article class="project-card">
-            <div class="project-card-media">
-              <img src="images/make6-map.jpg" alt="Google My Map: The Hidden Geography of AI, with pins on data centers, mines and labor hubs worldwide" loading="lazy">
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 07</span>
-                <span class="badge">Make 6</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Mapping Where AI Physically Lives</h3>
-              <p>
-                Interactive spatial mapping of planetary AI infrastructure using Google My Maps and Google Earth 3D flyovers.
-              </p>
-              <a href="makes/make6.html" class="project-card-footer">
-                <span>Explore interactive map</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 7 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(11, 110, 153, 0.16), rgba(179, 38, 30, 0.14)); font-size: 3rem;">
-              <span aria-hidden="true">🕸️</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 08</span>
-                <span class="badge">Make 7</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Who Has My Data? A Network of My Apps</h3>
-              <p>
-                An interactive network of my digital life: the data I create, the apps that collect it, the companies that own them, and who else ends up seeing it.
-              </p>
-              <a href="makes/make7.html" class="project-card-footer">
-                <span>Explore the network</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 8 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(201, 77, 6, 0.16), rgba(31, 107, 63, 0.16)); font-size: 3rem;">
-              <span aria-hidden="true">📣</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 09</span>
-                <span class="badge">Make 8</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Coach Speak Bot: A Football Coach Text Generator</h3>
-              <p>
-                A Tracery bot that generates defensive-line coaching yells, with 120 outputs generated, 8 curated, and a statement on where the human fits in.
-              </p>
-              <a href="makes/make8.html" class="project-card-footer">
-                <span>Try the bot</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 9 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(11, 110, 153, 0.18), rgba(179, 38, 30, 0.18)); font-size: 3rem;">
-              <span aria-hidden="true">🎞️</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 10</span>
-                <span class="badge">Make 9</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Film Don't Lie: A Game About AI Grading Football Film</h3>
-              <p>
-                A Twine game where you play #94 as an AI called TAPE grades film and sets the depth chart. A hidden trust meter decides your ending.
-              </p>
-              <a href="makes/make9.html" class="project-card-footer">
-                <span>Play the game</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 10 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(91, 61, 245, 0.18)); font-size: 3rem;">
-              <span aria-hidden="true">🧾</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 11</span>
-                <span class="badge">Make 10</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Who Taught the Machine? A Zine on AI’s Hidden Workers</h3>
-              <p>
-                An 8-page digital zine on the data labelers in Kenya paid $1.32–$2 an hour to make ChatGPT "less toxic," built from TIME’s 2023 reporting.
-              </p>
-              <a href="makes/make10.html" class="project-card-footer">
-                <span>Read the zine</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 11 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(14, 165, 233, 0.18)); font-size: 3rem;">
-              <span aria-hidden="true">🌍</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 12</span>
-                <span class="badge">Make 11</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>552 Tons: The Carbon Cost of Training AI</h3>
-              <p>
-                An interactive visualization turning the 552 tons of CO₂ from training GPT-3 into flights, cars, and tree-years, plus a slider for your own prompts.
-              </p>
-              <a href="makes/make11.html" class="project-card-footer">
-                <span>Try the visualization</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 12 -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(91, 61, 245, 0.18), rgba(236, 72, 153, 0.18)); font-size: 3rem;">
-              <span aria-hidden="true">🏛️</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 13</span>
-                <span class="badge">Make 12</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>How We Used to Ask: A 2070 Museum Exhibit on Search</h3>
-              <p>
-                An interactive museum slideshow set in 2070, where a guide shows a kid what searching was like before AI Companions answered for us.
-              </p>
-              <a href="makes/make12.html" class="project-card-footer">
-                <span>Visit the exhibit</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Make 13: Capstone (this site) -->
-          <article class="project-card">
-            <div class="project-card-media emoji-media" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: linear-gradient(135deg, rgba(91, 61, 245, 0.2), rgba(16, 185, 129, 0.2));">
-              <span aria-hidden="true" style="font-size: 3rem;">📍</span>
-              <span style="font-family: var(--font-heading); font-weight: 800;">You are here</span>
-            </div>
-            <div class="project-card-body">
-              <div class="badge-row">
-                <span class="badge">Week 14</span>
-                <span class="badge">Make 13</span>
-                <span class="badge badge-success">✓ Completed</span>
-              </div>
-              <h3>Final Capstone: This Portfolio Website</h3>
-              <p>
-                The site you're on right now. It began as Make 1 and grew all semester into one home for all 13 makes, my reflections, and my AI and sustainability research.
-              </p>
-              <a href="projects.html#make-13" class="project-card-footer">
-                <span>See how it came together</span>
+              <a href="other/market-why/index.html" class="project-card-footer">
+                <span>Open the dashboard</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -570,6 +387,38 @@
       localStorage.setItem('theme', newDark ? 'dark' : 'light');
     });
   </script>
+  <script>
+    // Live Coach Speak Bot: grammar from Make 8.
+    (function () {
+      const GRAMMAR = {"origin": ["#name#! #critique.capitalize#. #fix#. #closer#", "#opener#. #critique.capitalize#. You look like #comparison#. #closer#", "#name#, #critique#. #fix#, or we're doing #punishment#.", "#opener#. #wisdom#. #closer#", "#name#! I've seen #comparison# with better #skill#. #fix#.", "#opener#. #critique.capitalize#, and #critique2#. That's #punishment# after practice. #closer#", "Listen up, #name#. #wisdom#. #fix#. #closer#", "#name#, that rep was #rating#. #fix#. #closer#"], "opener": ["Hey", "Whoa whoa whoa", "Nope", "Run it back", "Stop the tape", "Everybody look at this", "Back it up", "Freeze it right there", "Oh my goodness"], "name": ["Big Man", "Ninety-Five", "Hoss", "Tank", "Bubba", "Big Fella", "Sixty-Eight", "Sweet Pea", "Young Man", "Mister Personality", "Freshman"], "critique": ["your pad level is up in the clouds", "you got off the ball like you were waiting for a text back", "your hands are outside the frame again", "you took a false step", "you're standing straight up", "your get-off was a full business day late", "you peeked into the backfield", "you two-gapped the wrong gap", "your swim move looked like the backstroke", "your feet are stuck in cement", "you're playing with your eyes closed", "you hesitated on the snap count"], "critique2": ["your eyes were in the stands", "your hips were on vacation", "your stance has a hole in it", "your hands showed up after the play", "you forgot the stunt call"], "comparison": ["a lawn chair in a windstorm", "a fridge somebody left on the curb", "a baby deer on ice", "a mattress falling down the stairs", "a parked car", "a mall cop on his day off", "a sumo wrestler at a ballet recital", "a grocery bag in the wind", "my grandmother after Thanksgiving dinner", "a vending machine that ate my dollar"], "fix": ["Get your hands inside", "Low man wins", "Shoot those hands", "Stay square", "Win the first step", "Bend at the knees, not the waist", "Read the guard, not the quarterback", "Rip through and flatten", "Get your butt down", "Eyes on the ball, go on the ball", "Drive your feet through contact"], "wisdom": ["The sled doesn't care how you feel", "Pad level is a lifestyle", "Football is a game of inches and you're giving away yards", "Nobody remembers the guy who almost made the tackle", "The film never lies, and right now it's yelling", "Low man wins, every rep, every day", "Your first step is your résumé", "The A-gap is not a suggestion", "Hustle is free and you're acting like it costs money"], "skill": ["pad level", "get-off", "hand placement", "footwork", "effort", "eyes", "leverage", "pursuit angles"], "punishment": ["#count# up-downs", "#count# gassers", "bear crawls to the goal line and back", "a sled session with your name on it", "#count# reps of bag drills", "#count# laps around the practice field"], "count": ["ten", "twelve", "fifteen", "twenty", "forty", "a hundred"], "rating": ["a C-minus on a good day", "soft as a dinner roll", "the worst thing I've seen since my fantasy draft", "almost good, and almost doesn't count", "not even on the tape I'd mail to my enemies", "a highlight, for the other team"], "closer": ["Again!", "Run it again.", "We go again.", "One more rep.", "Fix it.", "I need more!", "That's not us.", "Next rep!", "Do it right or do it twice.", "AGAIN."]};
+      const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+      function expand(sym, depth) {
+        if (depth > 8 || !GRAMMAR[sym]) return sym;
+        return pick(GRAMMAR[sym]).replace(/#([a-z0-9]+)(\.capitalize)?#/gi, (m, name, cap) => {
+          const out = expand(name, depth + 1);
+          return cap ? out.charAt(0).toUpperCase() + out.slice(1) : out;
+        });
+      }
+
+      const yell = document.getElementById('bot-yell');
+      const count = document.getElementById('bot-count');
+      const go = document.getElementById('bot-go');
+      if (!yell || !go) return;
+
+      let reps = 0;
+      go.addEventListener('click', () => {
+        const line = expand('origin', 0);
+        reps += 1;
+        yell.textContent = '"' + line + '"';
+        yell.classList.remove('bot-pop');
+        void yell.offsetWidth;
+        yell.classList.add('bot-pop');
+        count.textContent = 'Rep #' + reps;
+      });
+
+    })();
+  </script>
   <script src="site.js"></script>
+  <script src="ambient.js" data-mode="home"></script>
 </body>
 </html>
